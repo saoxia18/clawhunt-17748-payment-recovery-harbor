@@ -3,7 +3,7 @@ VERIFIER_INTEGRITY: PASS (7 files)
 =================================== FAILURES ===================================
 ____ test_process_crash_restart_recovers_exactly_once[before_ledger_commit] ____
 
-service = <conftest.Service object at 0x10baa3390>
+service = <conftest.Service object at 0x107542850>
 point = 'before_ledger_commit'
 
     @pytest.mark.parametrize("point", [
@@ -23,7 +23,7 @@ point = 'before_ledger_commit'
 tests/cases/test_recovery.py:20: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = <conftest.Service object at 0x10baa3390>, expected = 24
+service = <conftest.Service object at 0x107542850>, expected = 24
 settled = False, artifact = 'before_ledger_commit'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -50,7 +50,7 @@ E        +  where 0 = len([])
 tests/cases/conftest.py:105: AssertionError
 _ test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification] _
 
-service = <conftest.Service object at 0x10ba26290>
+service = <conftest.Service object at 0x107473ad0>
 point = 'after_ledger_before_notification'
 
     @pytest.mark.parametrize("point", [
@@ -70,7 +70,7 @@ point = 'after_ledger_before_notification'
 tests/cases/test_recovery.py:20: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = <conftest.Service object at 0x10ba26290>, expected = 24
+service = <conftest.Service object at 0x107473ad0>, expected = 24
 settled = False, artifact = 'after_ledger_before_notification'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -97,7 +97,7 @@ E        +  where 2 = len([(1, 'fee', 1), (1, 'merchant', 1)])
 tests/cases/conftest.py:105: AssertionError
 _ test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint] _
 
-service = <conftest.Service object at 0x10bb00b10>
+service = <conftest.Service object at 0x10759c910>
 point = 'after_notification_before_checkpoint'
 
     @pytest.mark.parametrize("point", [
@@ -117,7 +117,7 @@ point = 'after_notification_before_checkpoint'
 tests/cases/test_recovery.py:20: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = <conftest.Service object at 0x10bb00b10>, expected = 24
+service = <conftest.Service object at 0x10759c910>, expected = 24
 settled = False, artifact = 'after_notification_before_checkpoint'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -144,7 +144,7 @@ E        +  where 2 = len([(1, 'fee', 1), (1, 'merchant', 1)])
 tests/cases/conftest.py:105: AssertionError
 _____________ test_settled_batch_restart_completes_reconciliation ______________
 
-service = <conftest.Service object at 0x10bb20990>
+service = <conftest.Service object at 0x1075b5710>
 
     def test_settled_batch_restart_completes_reconciliation(service):
         assert service.post("/api/batches/B-00001/process", json={}).status_code == 200
@@ -159,7 +159,7 @@ service = <conftest.Service object at 0x10bb20990>
 tests/cases/test_recovery.py:39: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = <conftest.Service object at 0x10bb20990>, expected = 24
+service = <conftest.Service object at 0x1075b5710>, expected = 24
 settled = True, artifact = 'settled'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -197,4 +197,4 @@ FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly
 FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification]
 FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]
 FAILED tests/cases/test_recovery.py::test_settled_batch_restart_completes_reconciliation
-4 failed, 6 passed in 6.99s
+4 failed, 6 passed in 6.88s

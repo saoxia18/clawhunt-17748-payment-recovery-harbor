@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="5" skipped="0" tests="10" time="7.109" timestamp="2026-12-30T22:07:42.894481+08:00" hostname="IRONMANMac-Studio.local"><testcase classname="tests.cases.test_answer_isolation" name="test_public_verifier_does_not_import_reference_solution" time="0.003" /><testcase classname="tests.cases.test_answer_isolation" name="test_reference_package_contains_only_source_and_no_runtime_artifacts" time="0.000" /><testcase classname="tests.cases.test_legacy_contract" name="test_legacy_payment_refund_and_fee_contract" time="0.534" /><testcase classname="tests.cases.test_legacy_contract" name="test_http_validation_and_unknown_resources" time="0.569" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[before_ledger_commit]" time="1.095"><failure message="AssertionError: []&#10;assert (0 == 24)&#10; +  where 0 = len([])">service = &lt;conftest.Service object at 0x10b1e31d0&gt;
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="5" skipped="0" tests="10" time="7.005" timestamp="2026-12-30T22:19:45.819480+08:00" hostname="IRONMANMac-Studio.local"><testcase classname="tests.cases.test_answer_isolation" name="test_public_verifier_does_not_import_reference_solution" time="0.003" /><testcase classname="tests.cases.test_answer_isolation" name="test_reference_package_contains_only_source_and_no_runtime_artifacts" time="0.000" /><testcase classname="tests.cases.test_legacy_contract" name="test_legacy_payment_refund_and_fee_contract" time="0.535" /><testcase classname="tests.cases.test_legacy_contract" name="test_http_validation_and_unknown_resources" time="0.563" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[before_ledger_commit]" time="1.090"><failure message="AssertionError: []&#10;assert (0 == 24)&#10; +  where 0 = len([])">service = &lt;conftest.Service object at 0x1073482d0&gt;
 point = 'before_ledger_commit'
 
     @pytest.mark.parametrize("point", [
@@ -18,7 +18,7 @@ point = 'before_ledger_commit'
 tests/cases/test_recovery.py:20: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = &lt;conftest.Service object at 0x10b1e31d0&gt;, expected = 24
+service = &lt;conftest.Service object at 0x1073482d0&gt;, expected = 24
 settled = False, artifact = 'before_ledger_commit'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -46,7 +46,7 @@ E       AssertionError: []
 E       assert (0 == 24)
 E        +  where 0 = len([])
 
-tests/cases/conftest.py:109: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification]" time="1.096"><failure message="AssertionError: [(1, 'fee', 2), (1, 'merchant', 2), (2, 'fee', 1), (2, 'merchant', 1), (3, 'fee', 1), (3, 'merchant', 1), ...]&#10;assert False&#10; +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x10aef1d80&gt;)">service = &lt;conftest.Service object at 0x10b1367d0&gt;
+tests/cases/conftest.py:109: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification]" time="1.090"><failure message="AssertionError: [(1, 'fee', 2), (1, 'merchant', 2), (2, 'fee', 1), (2, 'merchant', 1), (3, 'fee', 1), (3, 'merchant', 1), ...]&#10;assert False&#10; +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x10704dff0&gt;)">service = &lt;conftest.Service object at 0x107292a50&gt;
 point = 'after_ledger_before_notification'
 
     @pytest.mark.parametrize("point", [
@@ -66,7 +66,7 @@ point = 'after_ledger_before_notification'
 tests/cases/test_recovery.py:20: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = &lt;conftest.Service object at 0x10b1367d0&gt;, expected = 24
+service = &lt;conftest.Service object at 0x107292a50&gt;, expected = 24
 settled = False, artifact = 'after_ledger_before_notification'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -89,9 +89,9 @@ settled = False, artifact = 'after_ledger_before_notification'
 &gt;       assert all(row[2] == 1 for row in ledger), ledger
 E       AssertionError: [(1, 'fee', 2), (1, 'merchant', 2), (2, 'fee', 1), (2, 'merchant', 1), (3, 'fee', 1), (3, 'merchant', 1), ...]
 E       assert False
-E        +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x10aef1d80&gt;)
+E        +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x10704dff0&gt;)
 
-tests/cases/conftest.py:106: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]" time="1.081"><failure message="AssertionError: [(1, 'fee', 2), (1, 'merchant', 2), (2, 'fee', 1), (2, 'merchant', 1), (3, 'fee', 1), (3, 'merchant', 1), ...]&#10;assert False&#10; +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x10afe1e50&gt;)">service = &lt;conftest.Service object at 0x10b262210&gt;
+tests/cases/conftest.py:106: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]" time="1.094"><failure message="AssertionError: [(1, 'fee', 2), (1, 'merchant', 2), (2, 'fee', 1), (2, 'merchant', 1), (3, 'fee', 1), (3, 'merchant', 1), ...]&#10;assert False&#10; +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x107141e50&gt;)">service = &lt;conftest.Service object at 0x1073bc410&gt;
 point = 'after_notification_before_checkpoint'
 
     @pytest.mark.parametrize("point", [
@@ -111,7 +111,7 @@ point = 'after_notification_before_checkpoint'
 tests/cases/test_recovery.py:20: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = &lt;conftest.Service object at 0x10b262210&gt;, expected = 24
+service = &lt;conftest.Service object at 0x1073bc410&gt;, expected = 24
 settled = False, artifact = 'after_notification_before_checkpoint'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -134,9 +134,9 @@ settled = False, artifact = 'after_notification_before_checkpoint'
 &gt;       assert all(row[2] == 1 for row in ledger), ledger
 E       AssertionError: [(1, 'fee', 2), (1, 'merchant', 2), (2, 'fee', 1), (2, 'merchant', 1), (3, 'fee', 1), (3, 'merchant', 1), ...]
 E       assert False
-E        +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x10afe1e50&gt;)
+E        +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x107141e50&gt;)
 
-tests/cases/conftest.py:106: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_settled_batch_restart_completes_reconciliation" time="1.030"><failure message="AssertionError: []&#10;assert (0 == 24)&#10; +  where 0 = len([])">service = &lt;conftest.Service object at 0x10b205250&gt;
+tests/cases/conftest.py:106: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_settled_batch_restart_completes_reconciliation" time="1.079"><failure message="AssertionError: []&#10;assert (0 == 24)&#10; +  where 0 = len([])">service = &lt;conftest.Service object at 0x1073be1d0&gt;
 
     def test_settled_batch_restart_completes_reconciliation(service):
         assert service.post("/api/batches/B-00001/process", json={}).status_code == 200
@@ -151,7 +151,7 @@ tests/cases/conftest.py:106: AssertionError</failure></testcase><testcase classn
 tests/cases/test_recovery.py:39: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = &lt;conftest.Service object at 0x10b205250&gt;, expected = 24
+service = &lt;conftest.Service object at 0x1073be1d0&gt;, expected = 24
 settled = True, artifact = 'settled'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -179,7 +179,7 @@ E       AssertionError: []
 E       assert (0 == 24)
 E        +  where 0 = len([])
 
-tests/cases/conftest.py:109: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_concurrent_process_and_recover_are_idempotent" time="0.838"><failure message="AssertionError: [(1, 'fee', 6), (1, 'merchant', 6), (2, 'fee', 6), (2, 'merchant', 6), (3, 'fee', 6), (3, 'merchant', 6), ...]&#10;assert False&#10; +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x10afe1e50&gt;)">service = &lt;conftest.Service object at 0x10b1e1a10&gt;
+tests/cases/conftest.py:109: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_concurrent_process_and_recover_are_idempotent" time="0.858"><failure message="AssertionError: [(1, 'fee', 6), (1, 'merchant', 6), (2, 'fee', 6), (2, 'merchant', 6), (3, 'fee', 6), (3, 'merchant', 6), ...]&#10;assert False&#10; +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x107142b50&gt;)">service = &lt;conftest.Service object at 0x1072e6610&gt;
 
     def test_concurrent_process_and_recover_are_idempotent(service):
         def process(_):
@@ -200,7 +200,7 @@ tests/cases/conftest.py:109: AssertionError</failure></testcase><testcase classn
 tests/cases/test_recovery.py:60: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = &lt;conftest.Service object at 0x10b1e1a10&gt;, expected = 24
+service = &lt;conftest.Service object at 0x1072e6610&gt;, expected = 24
 settled = False, artifact = 'concurrent'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -223,6 +223,6 @@ settled = False, artifact = 'concurrent'
 &gt;       assert all(row[2] == 1 for row in ledger), ledger
 E       AssertionError: [(1, 'fee', 6), (1, 'merchant', 6), (2, 'fee', 6), (2, 'merchant', 6), (3, 'fee', 6), (3, 'merchant', 6), ...]
 E       assert False
-E        +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x10afe1e50&gt;)
+E        +  where False = all(&lt;generator object assert_consistency.&lt;locals&gt;.&lt;genexpr&gt; at 0x107142b50&gt;)
 
-tests/cases/conftest.py:106: AssertionError</failure></testcase><testcase classname="tests.cases.test_seed_50000" name="test_default_seed_has_50000_deterministic_synthetic_rows" time="0.810" /></testsuite></testsuites>
+tests/cases/conftest.py:106: AssertionError</failure></testcase><testcase classname="tests.cases.test_seed_50000" name="test_default_seed_has_50000_deterministic_synthetic_rows" time="0.639" /></testsuite></testsuites>

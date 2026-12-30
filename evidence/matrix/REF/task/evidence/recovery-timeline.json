@@ -4,343 +4,343 @@
       "crash_point": "after_ledger_before_notification",
       "items": [
         {
-          "created_at": "2026-12-30T14:11:21.673786+00:00",
+          "created_at": "2026-12-30T14:23:18.442666+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 1
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.674242+00:00",
+          "created_at": "2026-12-30T14:23:18.443156+00:00",
           "event_type": "crash_injected",
           "payload": {
             "point": "after_ledger_before_notification"
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.231844+00:00",
+          "created_at": "2026-12-30T14:23:18.992219+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 1
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.233742+00:00",
+          "created_at": "2026-12-30T14:23:18.993866+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 2
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.235118+00:00",
+          "created_at": "2026-12-30T14:23:18.995254+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 2
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.235903+00:00",
+          "created_at": "2026-12-30T14:23:18.996138+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 3
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.237054+00:00",
+          "created_at": "2026-12-30T14:23:18.997390+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 3
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.237744+00:00",
+          "created_at": "2026-12-30T14:23:18.998095+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 4
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.238849+00:00",
+          "created_at": "2026-12-30T14:23:18.999201+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 4
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.239517+00:00",
+          "created_at": "2026-12-30T14:23:18.999931+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 5
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.240613+00:00",
+          "created_at": "2026-12-30T14:23:19.001096+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 5
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.241285+00:00",
+          "created_at": "2026-12-30T14:23:19.001768+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 6
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.242370+00:00",
+          "created_at": "2026-12-30T14:23:19.002840+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 6
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.243022+00:00",
+          "created_at": "2026-12-30T14:23:19.003494+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 7
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.244080+00:00",
+          "created_at": "2026-12-30T14:23:19.004547+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 7
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.244732+00:00",
+          "created_at": "2026-12-30T14:23:19.005412+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 8
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.245793+00:00",
+          "created_at": "2026-12-30T14:23:19.006716+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 8
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.246509+00:00",
+          "created_at": "2026-12-30T14:23:19.007602+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 9
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.247546+00:00",
+          "created_at": "2026-12-30T14:23:19.008814+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 9
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.248195+00:00",
+          "created_at": "2026-12-30T14:23:19.009546+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 10
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.249222+00:00",
+          "created_at": "2026-12-30T14:23:19.010675+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 10
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.249863+00:00",
+          "created_at": "2026-12-30T14:23:19.011367+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 11
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.250890+00:00",
+          "created_at": "2026-12-30T14:23:19.012464+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 11
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.251535+00:00",
+          "created_at": "2026-12-30T14:23:19.013156+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 12
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.252578+00:00",
+          "created_at": "2026-12-30T14:23:19.014260+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 12
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.253223+00:00",
+          "created_at": "2026-12-30T14:23:19.014944+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 13
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.254278+00:00",
+          "created_at": "2026-12-30T14:23:19.016037+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 13
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.254938+00:00",
+          "created_at": "2026-12-30T14:23:19.016699+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 14
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.255969+00:00",
+          "created_at": "2026-12-30T14:23:19.017759+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 14
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.256618+00:00",
+          "created_at": "2026-12-30T14:23:19.018413+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 15
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.257654+00:00",
+          "created_at": "2026-12-30T14:23:19.019569+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 15
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.258301+00:00",
+          "created_at": "2026-12-30T14:23:19.020273+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 16
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.259354+00:00",
+          "created_at": "2026-12-30T14:23:19.021340+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 16
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.259992+00:00",
+          "created_at": "2026-12-30T14:23:19.022013+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 17
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.261022+00:00",
+          "created_at": "2026-12-30T14:23:19.023102+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 17
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.261649+00:00",
+          "created_at": "2026-12-30T14:23:19.023780+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 18
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.262730+00:00",
+          "created_at": "2026-12-30T14:23:19.025018+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 18
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.263406+00:00",
+          "created_at": "2026-12-30T14:23:19.025763+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 19
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.264422+00:00",
+          "created_at": "2026-12-30T14:23:19.026893+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 19
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.265064+00:00",
+          "created_at": "2026-12-30T14:23:19.027563+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 20
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.266079+00:00",
+          "created_at": "2026-12-30T14:23:19.028642+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 20
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.266724+00:00",
+          "created_at": "2026-12-30T14:23:19.029297+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 21
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.267749+00:00",
+          "created_at": "2026-12-30T14:23:19.030386+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 21
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.268391+00:00",
+          "created_at": "2026-12-30T14:23:19.031055+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 22
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.269417+00:00",
+          "created_at": "2026-12-30T14:23:19.032151+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 22
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.270049+00:00",
+          "created_at": "2026-12-30T14:23:19.032835+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 23
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.271082+00:00",
+          "created_at": "2026-12-30T14:23:19.034002+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 23
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.271724+00:00",
+          "created_at": "2026-12-30T14:23:19.034801+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 24
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.272763+00:00",
+          "created_at": "2026-12-30T14:23:19.036051+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 24
@@ -352,343 +352,343 @@
       "crash_point": "after_notification_before_checkpoint",
       "items": [
         {
-          "created_at": "2026-12-30T14:11:22.842024+00:00",
+          "created_at": "2026-12-30T14:23:19.626703+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 1
           }
         },
         {
-          "created_at": "2026-12-30T14:11:22.844121+00:00",
+          "created_at": "2026-12-30T14:23:19.628811+00:00",
           "event_type": "crash_injected",
           "payload": {
             "point": "after_notification_before_checkpoint"
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.411566+00:00",
+          "created_at": "2026-12-30T14:23:20.187507+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 1
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.413832+00:00",
+          "created_at": "2026-12-30T14:23:20.189795+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 2
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.415950+00:00",
+          "created_at": "2026-12-30T14:23:20.192006+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 2
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.416850+00:00",
+          "created_at": "2026-12-30T14:23:20.192863+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 3
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.418114+00:00",
+          "created_at": "2026-12-30T14:23:20.194102+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 3
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.418828+00:00",
+          "created_at": "2026-12-30T14:23:20.194823+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 4
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.419977+00:00",
+          "created_at": "2026-12-30T14:23:20.195945+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 4
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.420655+00:00",
+          "created_at": "2026-12-30T14:23:20.196607+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 5
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.421773+00:00",
+          "created_at": "2026-12-30T14:23:20.197692+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 5
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.422433+00:00",
+          "created_at": "2026-12-30T14:23:20.198335+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 6
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.423543+00:00",
+          "created_at": "2026-12-30T14:23:20.199396+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 6
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.424220+00:00",
+          "created_at": "2026-12-30T14:23:20.200036+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 7
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.425330+00:00",
+          "created_at": "2026-12-30T14:23:20.201098+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 7
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.426004+00:00",
+          "created_at": "2026-12-30T14:23:20.201744+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 8
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.427073+00:00",
+          "created_at": "2026-12-30T14:23:20.202788+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 8
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.427781+00:00",
+          "created_at": "2026-12-30T14:23:20.203435+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 9
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.428840+00:00",
+          "created_at": "2026-12-30T14:23:20.204477+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 9
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.429491+00:00",
+          "created_at": "2026-12-30T14:23:20.205123+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 10
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.430530+00:00",
+          "created_at": "2026-12-30T14:23:20.206155+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 10
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.431166+00:00",
+          "created_at": "2026-12-30T14:23:20.206788+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 11
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.432212+00:00",
+          "created_at": "2026-12-30T14:23:20.207810+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 11
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.432851+00:00",
+          "created_at": "2026-12-30T14:23:20.208438+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 12
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.433902+00:00",
+          "created_at": "2026-12-30T14:23:20.209455+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 12
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.434577+00:00",
+          "created_at": "2026-12-30T14:23:20.210089+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 13
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.435645+00:00",
+          "created_at": "2026-12-30T14:23:20.211240+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 13
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.436296+00:00",
+          "created_at": "2026-12-30T14:23:20.212144+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 14
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.437345+00:00",
+          "created_at": "2026-12-30T14:23:20.213433+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 14
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.437984+00:00",
+          "created_at": "2026-12-30T14:23:20.214138+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 15
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.439047+00:00",
+          "created_at": "2026-12-30T14:23:20.215217+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 15
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.439689+00:00",
+          "created_at": "2026-12-30T14:23:20.215860+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 16
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.440737+00:00",
+          "created_at": "2026-12-30T14:23:20.216928+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 16
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.441384+00:00",
+          "created_at": "2026-12-30T14:23:20.217592+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 17
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.442418+00:00",
+          "created_at": "2026-12-30T14:23:20.218753+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 17
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.443056+00:00",
+          "created_at": "2026-12-30T14:23:20.219544+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 18
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.444110+00:00",
+          "created_at": "2026-12-30T14:23:20.220708+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 18
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.444747+00:00",
+          "created_at": "2026-12-30T14:23:20.221371+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 19
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.445910+00:00",
+          "created_at": "2026-12-30T14:23:20.222445+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 19
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.446551+00:00",
+          "created_at": "2026-12-30T14:23:20.223100+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 20
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.447596+00:00",
+          "created_at": "2026-12-30T14:23:20.224186+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 20
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.448230+00:00",
+          "created_at": "2026-12-30T14:23:20.224850+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 21
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.449304+00:00",
+          "created_at": "2026-12-30T14:23:20.226020+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 21
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.449958+00:00",
+          "created_at": "2026-12-30T14:23:20.226815+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 22
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.451007+00:00",
+          "created_at": "2026-12-30T14:23:20.228059+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 22
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.451651+00:00",
+          "created_at": "2026-12-30T14:23:20.228787+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 23
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.452687+00:00",
+          "created_at": "2026-12-30T14:23:20.229909+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 23
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.453322+00:00",
+          "created_at": "2026-12-30T14:23:20.230576+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 24
           }
         },
         {
-          "created_at": "2026-12-30T14:11:23.454360+00:00",
+          "created_at": "2026-12-30T14:23:20.231643+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 24
@@ -700,360 +700,360 @@
       "crash_point": "after_settlement_before_checkpoint",
       "items": [
         {
-          "created_at": "2026-12-30T14:11:24.051681+00:00",
+          "created_at": "2026-12-30T14:23:20.834410+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 1
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.054614+00:00",
+          "created_at": "2026-12-30T14:23:20.837345+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 1
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.055653+00:00",
+          "created_at": "2026-12-30T14:23:20.838291+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 2
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.056921+00:00",
+          "created_at": "2026-12-30T14:23:20.839572+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 2
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.057672+00:00",
+          "created_at": "2026-12-30T14:23:20.840293+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 3
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.058812+00:00",
+          "created_at": "2026-12-30T14:23:20.841431+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 3
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.059512+00:00",
+          "created_at": "2026-12-30T14:23:20.842181+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 4
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.060647+00:00",
+          "created_at": "2026-12-30T14:23:20.843320+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 4
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.061337+00:00",
+          "created_at": "2026-12-30T14:23:20.843993+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 5
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.062447+00:00",
+          "created_at": "2026-12-30T14:23:20.845105+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 5
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.063124+00:00",
+          "created_at": "2026-12-30T14:23:20.845776+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 6
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.064222+00:00",
+          "created_at": "2026-12-30T14:23:20.846853+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 6
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.064883+00:00",
+          "created_at": "2026-12-30T14:23:20.847597+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 7
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.065957+00:00",
+          "created_at": "2026-12-30T14:23:20.848676+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 7
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.066628+00:00",
+          "created_at": "2026-12-30T14:23:20.849359+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 8
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.067710+00:00",
+          "created_at": "2026-12-30T14:23:20.850444+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 8
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.068368+00:00",
+          "created_at": "2026-12-30T14:23:20.851093+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 9
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.069447+00:00",
+          "created_at": "2026-12-30T14:23:20.852136+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 9
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.070103+00:00",
+          "created_at": "2026-12-30T14:23:20.852776+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 10
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.071159+00:00",
+          "created_at": "2026-12-30T14:23:20.853805+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 10
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.071816+00:00",
+          "created_at": "2026-12-30T14:23:20.854429+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 11
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.072871+00:00",
+          "created_at": "2026-12-30T14:23:20.855478+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 11
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.073530+00:00",
+          "created_at": "2026-12-30T14:23:20.856113+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 12
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.074582+00:00",
+          "created_at": "2026-12-30T14:23:20.857194+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 12
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.075225+00:00",
+          "created_at": "2026-12-30T14:23:20.857825+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 13
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.076271+00:00",
+          "created_at": "2026-12-30T14:23:20.858868+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 13
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.076913+00:00",
+          "created_at": "2026-12-30T14:23:20.859497+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 14
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.078126+00:00",
+          "created_at": "2026-12-30T14:23:20.860538+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 14
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.078895+00:00",
+          "created_at": "2026-12-30T14:23:20.861162+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 15
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.079979+00:00",
+          "created_at": "2026-12-30T14:23:20.862210+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 15
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.080695+00:00",
+          "created_at": "2026-12-30T14:23:20.862849+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 16
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.081780+00:00",
+          "created_at": "2026-12-30T14:23:20.863890+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 16
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.082447+00:00",
+          "created_at": "2026-12-30T14:23:20.864526+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 17
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.083728+00:00",
+          "created_at": "2026-12-30T14:23:20.865583+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 17
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.084473+00:00",
+          "created_at": "2026-12-30T14:23:20.866213+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 18
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.085731+00:00",
+          "created_at": "2026-12-30T14:23:20.867243+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 18
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.086529+00:00",
+          "created_at": "2026-12-30T14:23:20.867877+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 19
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.087682+00:00",
+          "created_at": "2026-12-30T14:23:20.868932+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 19
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.088374+00:00",
+          "created_at": "2026-12-30T14:23:20.869563+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 20
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.089455+00:00",
+          "created_at": "2026-12-30T14:23:20.870629+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 20
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.090136+00:00",
+          "created_at": "2026-12-30T14:23:20.871321+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 21
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.091233+00:00",
+          "created_at": "2026-12-30T14:23:20.872375+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 21
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.091910+00:00",
+          "created_at": "2026-12-30T14:23:20.873006+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 22
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.093095+00:00",
+          "created_at": "2026-12-30T14:23:20.874024+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 22
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.093921+00:00",
+          "created_at": "2026-12-30T14:23:20.874646+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 23
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.095136+00:00",
+          "created_at": "2026-12-30T14:23:20.875683+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 23
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.095822+00:00",
+          "created_at": "2026-12-30T14:23:20.876312+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 24
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.096920+00:00",
+          "created_at": "2026-12-30T14:23:20.877361+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 24
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.105119+00:00",
+          "created_at": "2026-12-30T14:23:20.885135+00:00",
           "event_type": "batch_settled",
           "payload": {}
         },
         {
-          "created_at": "2026-12-30T14:11:24.105404+00:00",
+          "created_at": "2026-12-30T14:23:20.885407+00:00",
           "event_type": "crash_injected",
           "payload": {
             "point": "after_settlement_before_checkpoint"
           }
         },
         {
-          "created_at": "2026-12-30T14:11:24.591760+00:00",
+          "created_at": "2026-12-30T14:23:21.371671+00:00",
           "event_type": "reconciliation_completed",
           "payload": {}
         },
         {
-          "created_at": "2026-12-30T14:11:24.611933+00:00",
+          "created_at": "2026-12-30T14:23:21.391656+00:00",
           "event_type": "batch_settled",
           "payload": {}
         }
@@ -1063,343 +1063,343 @@
       "crash_point": "before_ledger_commit",
       "items": [
         {
-          "created_at": "2026-12-30T14:11:20.551126+00:00",
+          "created_at": "2026-12-30T14:23:17.248067+00:00",
           "event_type": "crash_injected",
           "payload": {
             "point": "before_ledger_commit"
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.025999+00:00",
+          "created_at": "2026-12-30T14:23:17.804077+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 1
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.029258+00:00",
+          "created_at": "2026-12-30T14:23:17.807417+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 1
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.030342+00:00",
+          "created_at": "2026-12-30T14:23:17.808659+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 2
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.031600+00:00",
+          "created_at": "2026-12-30T14:23:17.810084+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 2
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.032316+00:00",
+          "created_at": "2026-12-30T14:23:17.810992+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 3
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.033437+00:00",
+          "created_at": "2026-12-30T14:23:17.812227+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 3
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.034097+00:00",
+          "created_at": "2026-12-30T14:23:17.812951+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 4
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.035199+00:00",
+          "created_at": "2026-12-30T14:23:17.814100+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 4
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.035858+00:00",
+          "created_at": "2026-12-30T14:23:17.814920+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 5
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.036944+00:00",
+          "created_at": "2026-12-30T14:23:17.816291+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 5
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.037582+00:00",
+          "created_at": "2026-12-30T14:23:17.817040+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 6
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.038665+00:00",
+          "created_at": "2026-12-30T14:23:17.818236+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 6
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.039357+00:00",
+          "created_at": "2026-12-30T14:23:17.818941+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 7
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.040437+00:00",
+          "created_at": "2026-12-30T14:23:17.820121+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 7
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.041096+00:00",
+          "created_at": "2026-12-30T14:23:17.820878+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 8
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.042181+00:00",
+          "created_at": "2026-12-30T14:23:17.822083+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 8
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.042827+00:00",
+          "created_at": "2026-12-30T14:23:17.822892+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 9
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.043882+00:00",
+          "created_at": "2026-12-30T14:23:17.824102+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 9
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.044592+00:00",
+          "created_at": "2026-12-30T14:23:17.824806+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 10
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.045665+00:00",
+          "created_at": "2026-12-30T14:23:17.825919+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 10
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.046312+00:00",
+          "created_at": "2026-12-30T14:23:17.826606+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 11
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.047359+00:00",
+          "created_at": "2026-12-30T14:23:17.827706+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 11
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.047997+00:00",
+          "created_at": "2026-12-30T14:23:17.828387+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 12
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.049046+00:00",
+          "created_at": "2026-12-30T14:23:17.829576+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 12
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.049672+00:00",
+          "created_at": "2026-12-30T14:23:17.830395+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 13
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.050702+00:00",
+          "created_at": "2026-12-30T14:23:17.831624+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 13
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.051330+00:00",
+          "created_at": "2026-12-30T14:23:17.832363+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 14
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.052358+00:00",
+          "created_at": "2026-12-30T14:23:17.833464+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 14
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.052984+00:00",
+          "created_at": "2026-12-30T14:23:17.834138+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 15
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.054000+00:00",
+          "created_at": "2026-12-30T14:23:17.835336+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 15
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.054629+00:00",
+          "created_at": "2026-12-30T14:23:17.836006+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 16
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.055653+00:00",
+          "created_at": "2026-12-30T14:23:17.837252+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 16
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.056280+00:00",
+          "created_at": "2026-12-30T14:23:17.837926+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 17
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.057306+00:00",
+          "created_at": "2026-12-30T14:23:17.839161+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 17
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.057932+00:00",
+          "created_at": "2026-12-30T14:23:17.839888+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 18
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.058974+00:00",
+          "created_at": "2026-12-30T14:23:17.840984+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 18
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.059600+00:00",
+          "created_at": "2026-12-30T14:23:17.841643+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 19
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.060753+00:00",
+          "created_at": "2026-12-30T14:23:17.842902+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 19
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.061510+00:00",
+          "created_at": "2026-12-30T14:23:17.843537+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 20
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.062562+00:00",
+          "created_at": "2026-12-30T14:23:17.844606+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 20
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.063188+00:00",
+          "created_at": "2026-12-30T14:23:17.845262+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 21
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.064219+00:00",
+          "created_at": "2026-12-30T14:23:17.846318+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 21
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.064853+00:00",
+          "created_at": "2026-12-30T14:23:17.846955+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 22
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.066020+00:00",
+          "created_at": "2026-12-30T14:23:17.847986+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 22
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.066857+00:00",
+          "created_at": "2026-12-30T14:23:17.848612+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 23
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.068080+00:00",
+          "created_at": "2026-12-30T14:23:17.849635+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 23
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.068889+00:00",
+          "created_at": "2026-12-30T14:23:17.850266+00:00",
           "event_type": "ledger_committed",
           "payload": {
             "payment_id": 24
           }
         },
         {
-          "created_at": "2026-12-30T14:11:21.070097+00:00",
+          "created_at": "2026-12-30T14:23:17.851287+00:00",
           "event_type": "checkpoint_advanced",
           "payload": {
             "payment_id": 24

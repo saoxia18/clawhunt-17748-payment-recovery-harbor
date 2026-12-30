@@ -8,7 +8,7 @@
       "expected": "pass",
       "exit_code": 0,
       "detected": true,
-      "elapsed_seconds": 7.333,
+      "elapsed_seconds": 7.861,
       "tests": 10,
       "failures": 0,
       "errors": 0,
@@ -19,7 +19,7 @@
       "expected": "reject",
       "exit_code": 1,
       "detected": true,
-      "elapsed_seconds": 7.153,
+      "elapsed_seconds": 7.177,
       "tests": 10,
       "failures": 5,
       "errors": 0,
@@ -30,7 +30,7 @@
       "expected": "reject",
       "exit_code": 1,
       "detected": true,
-      "elapsed_seconds": 7.056,
+      "elapsed_seconds": 7.04,
       "tests": 10,
       "failures": 2,
       "errors": 0,
@@ -41,7 +41,7 @@
       "expected": "reject",
       "exit_code": 1,
       "detected": true,
-      "elapsed_seconds": 7.222,
+      "elapsed_seconds": 7.078,
       "tests": 10,
       "failures": 4,
       "errors": 0,
@@ -52,7 +52,7 @@
       "expected": "reject",
       "exit_code": 1,
       "detected": true,
-      "elapsed_seconds": 7.199,
+      "elapsed_seconds": 7.094,
       "tests": 10,
       "failures": 4,
       "errors": 0,
@@ -63,7 +63,7 @@
       "expected": "reject",
       "exit_code": 1,
       "detected": true,
-      "elapsed_seconds": 7.307,
+      "elapsed_seconds": 7.319,
       "tests": 10,
       "failures": 1,
       "errors": 0,
@@ -74,7 +74,7 @@
       "expected": "reject",
       "exit_code": 1,
       "detected": true,
-      "elapsed_seconds": 7.77,
+      "elapsed_seconds": 8.081,
       "tests": 10,
       "failures": 1,
       "errors": 0,
@@ -93,11 +93,11 @@
     }
   ]
 }
-{"status": "passed", "dependencies": 19, "files_scanned": 375, "findings": 0}
+{"status": "passed", "dependencies": 20, "files_scanned": 378, "findings": 0}
 TRAJECTORY steps=8 milestones=6
 {
   "status": "passed",
-  "generated_at": "2026-12-30T14:12:10.456332+00:00",
+  "generated_at": "2026-12-30T14:24:07.395551+00:00",
   "task_id": 17748,
   "checks": [
     {
@@ -165,7 +165,7 @@ TRAJECTORY steps=8 milestones=6
       "name": "sources_and_licenses",
       "passed": true,
       "evidence": {
-        "dependencies": 19,
+        "dependencies": 20,
         "findings": 0
       }
     },
@@ -210,8 +210,8 @@ TRAJECTORY steps=8 milestones=6
       "name": "hashed_dependency_lock",
       "passed": true,
       "evidence": {
-        "distributions": 19,
-        "artifact_hashes": 191
+        "distributions": 20,
+        "artifact_hashes": 270
       }
     }
   ],
@@ -243,7 +243,7 @@ TRAJECTORY steps=8 milestones=6
     }
   ],
   "file_count": 1499,
-  "file_manifest_sha256": "cbcb79dbe44481405ba746375d9148e7de44b24e02edc93b0ee29c64d49604e9",
+  "file_manifest_sha256": "b570f6e8afd5ae1395fc6b3690db03ab4b1da92067f0fe645ac078d378b2172e",
   "docker_cli_available": false,
   "local_docker_build_verified": false,
   "docker_note": "本机无 Docker CLI；本地已验证 Python 3.11 锁定依赖的三次干净复跑。云端 Docker 实际结果另见公开仓库 Actions，不在此预先宣称。"

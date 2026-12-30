@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="10" time="6.955" timestamp="2026-12-30T22:07:57.479056+08:00" hostname="IRONMANMac-Studio.local"><testcase classname="tests.cases.test_answer_isolation" name="test_public_verifier_does_not_import_reference_solution" time="0.003" /><testcase classname="tests.cases.test_answer_isolation" name="test_reference_package_contains_only_source_and_no_runtime_artifacts" time="0.000" /><testcase classname="tests.cases.test_legacy_contract" name="test_legacy_payment_refund_and_fee_contract" time="0.536" /><testcase classname="tests.cases.test_legacy_contract" name="test_http_validation_and_unknown_resources" time="0.563" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[before_ledger_commit]" time="1.109" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification]" time="1.092"><failure message="AssertionError: Internal Server Error&#10;assert 500 == 200&#10; +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code">service = &lt;conftest.Service object at 0x108f10a90&gt;
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="10" time="6.977" timestamp="2026-12-30T22:20:00.185495+08:00" hostname="IRONMANMac-Studio.local"><testcase classname="tests.cases.test_answer_isolation" name="test_public_verifier_does_not_import_reference_solution" time="0.003" /><testcase classname="tests.cases.test_answer_isolation" name="test_reference_package_contains_only_source_and_no_runtime_artifacts" time="0.000" /><testcase classname="tests.cases.test_legacy_contract" name="test_legacy_payment_refund_and_fee_contract" time="0.653" /><testcase classname="tests.cases.test_legacy_contract" name="test_http_validation_and_unknown_resources" time="0.569" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[before_ledger_commit]" time="1.180" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification]" time="1.112"><failure message="AssertionError: Internal Server Error&#10;assert 500 == 200&#10; +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code">service = &lt;conftest.Service object at 0x10b207c50&gt;
 point = 'after_ledger_before_notification'
 
     @pytest.mark.parametrize("point", [
@@ -17,7 +17,7 @@ E       AssertionError: Internal Server Error
 E       assert 500 == 200
 E        +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code
 
-tests/cases/test_recovery.py:19: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]" time="1.102"><failure message="AssertionError: Internal Server Error&#10;assert 500 == 200&#10; +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code">service = &lt;conftest.Service object at 0x10f00e4d0&gt;
+tests/cases/test_recovery.py:19: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]" time="1.120"><failure message="AssertionError: Internal Server Error&#10;assert 500 == 200&#10; +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code">service = &lt;conftest.Service object at 0x10b29e950&gt;
 point = 'after_notification_before_checkpoint'
 
     @pytest.mark.parametrize("point", [
@@ -36,7 +36,7 @@ E       AssertionError: Internal Server Error
 E       assert 500 == 200
 E        +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code
 
-tests/cases/test_recovery.py:19: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_settled_batch_restart_completes_reconciliation" time="1.073"><failure message="AssertionError: [(24, 24, 'processing')]&#10;assert [(24, 24, 'processing')] == [(24, 24, 'reconciled')]&#10;  &#10;  At index 0 diff: (24, 24, 'processing') != (24, 24, 'reconciled')&#10;  Use -v to get more diff">service = &lt;conftest.Service object at 0x108eaf210&gt;
+tests/cases/test_recovery.py:19: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_settled_batch_restart_completes_reconciliation" time="1.090"><failure message="AssertionError: [(24, 24, 'processing')]&#10;assert [(24, 24, 'processing')] == [(24, 24, 'reconciled')]&#10;  &#10;  At index 0 diff: (24, 24, 'processing') != (24, 24, 'reconciled')&#10;  Use -v to get more diff">service = &lt;conftest.Service object at 0x10b29f550&gt;
 
     def test_settled_batch_restart_completes_reconciliation(service):
         assert service.post("/api/batches/B-00001/process", json={}).status_code == 200
@@ -51,7 +51,7 @@ tests/cases/test_recovery.py:19: AssertionError</failure></testcase><testcase cl
 tests/cases/test_recovery.py:39: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = &lt;conftest.Service object at 0x108eaf210&gt;, expected = 24
+service = &lt;conftest.Service object at 0x10b29f550&gt;, expected = 24
 settled = True, artifact = 'settled'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -82,7 +82,7 @@ E
 E         At index 0 diff: (24, 24, 'processing') != (24, 24, 'reconciled')
 E         Use -v to get more diff
 
-tests/cases/conftest.py:110: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_concurrent_process_and_recover_are_idempotent" time="0.749"><failure message="AssertionError: ['Internal Server Error', '{&quot;id&quot;:&quot;B-00001&quot;,&quot;expected_count&quot;:24,&quot;status&quot;:&quot;processed&quot;,&quot;checkpoint&quot;:{&quot;last_sequence&quot;:24,&quot;...econciled&quot;:false}', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error']&#10;assert False&#10; +  where False = all(&lt;generator object test_concurrent_process_and_recover_are_idempotent.&lt;locals&gt;.&lt;genexpr&gt; at 0x108c63850&gt;)">service = &lt;conftest.Service object at 0x10f007090&gt;
+tests/cases/conftest.py:110: AssertionError</failure></testcase><testcase classname="tests.cases.test_recovery" name="test_concurrent_process_and_recover_are_idempotent" time="0.555"><failure message="AssertionError: ['Internal Server Error', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error', '{&quot;id&quot;:&quot;B-00001&quot;,...ments&quot;:24,&quot;duplicate_ledger_rows&quot;:0,&quot;notifications&quot;:24,&quot;missing_count&quot;:0,&quot;reconciled&quot;:false}', 'Internal Server Error']&#10;assert False&#10; +  where False = all(&lt;generator object test_concurrent_process_and_recover_are_idempotent.&lt;locals&gt;.&lt;genexpr&gt; at 0x10b0805f0&gt;)">service = &lt;conftest.Service object at 0x10b206cd0&gt;
 
     def test_concurrent_process_and_recover_are_idempotent(service):
         def process(_):
@@ -91,8 +91,8 @@ tests/cases/conftest.py:110: AssertionError</failure></testcase><testcase classn
         with ThreadPoolExecutor(max_workers=6) as pool:
             responses = list(pool.map(process, range(6)))
 &gt;       assert all(response.status_code == 200 for response in responses), [r.text for r in responses]
-E       AssertionError: ['Internal Server Error', '{"id":"B-00001","expected_count":24,"status":"processed","checkpoint":{"last_sequence":24,"...econciled":false}', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error']
+E       AssertionError: ['Internal Server Error', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error', '{"id":"B-00001",...ments":24,"duplicate_ledger_rows":0,"notifications":24,"missing_count":0,"reconciled":false}', 'Internal Server Error']
 E       assert False
-E        +  where False = all(&lt;generator object test_concurrent_process_and_recover_are_idempotent.&lt;locals&gt;.&lt;genexpr&gt; at 0x108c63850&gt;)
+E        +  where False = all(&lt;generator object test_concurrent_process_and_recover_are_idempotent.&lt;locals&gt;.&lt;genexpr&gt; at 0x10b0805f0&gt;)
 
-tests/cases/test_recovery.py:52: AssertionError</failure></testcase><testcase classname="tests.cases.test_seed_50000" name="test_default_seed_has_50000_deterministic_synthetic_rows" time="0.678" /></testsuite></testsuites>
+tests/cases/test_recovery.py:52: AssertionError</failure></testcase><testcase classname="tests.cases.test_seed_50000" name="test_default_seed_has_50000_deterministic_synthetic_rows" time="0.646" /></testsuite></testsuites>

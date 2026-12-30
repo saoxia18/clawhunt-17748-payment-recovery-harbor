@@ -3,7 +3,7 @@ VERIFIER_INTEGRITY: PASS (7 files)
 =================================== FAILURES ===================================
 _ test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint] _
 
-service = <conftest.Service object at 0x109440d90>
+service = <conftest.Service object at 0x10947f7d0>
 point = 'after_notification_before_checkpoint'
 
     @pytest.mark.parametrize("point", [
@@ -26,4 +26,4 @@ tests/cases/test_recovery.py:19: AssertionError
 - generated xml file: /Users/bruceliu/projects/clawhunt-agent/deliverables/17748/evidence/clean_runs/run1/task/evidence/matrix/M5_DUPLICATE_NOTIFICATION/task/evidence/junit.xml -
 =========================== short test summary info ============================
 FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]
-1 failed, 9 passed in 7.69s
+1 failed, 9 passed in 7.83s

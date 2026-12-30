@@ -4,6 +4,7 @@
   {"name":"certifi","version":"2026.11.20","spdx":"MPL-2.0"},
   {"name":"click","version":"8.5.1","spdx":"BSD-3-Clause"},
   {"name":"fastapi","version":"0.115.6","spdx":"MIT"},
+  {"name":"greenlet","version":"3.5.6","spdx":"MIT AND PSF-2.0"},
   {"name":"h11","version":"0.16.0","spdx":"MIT"},
   {"name":"httpcore","version":"1.0.9","spdx":"BSD-3-Clause"},
   {"name":"httpx","version":"0.28.1","spdx":"BSD-3-Clause"},

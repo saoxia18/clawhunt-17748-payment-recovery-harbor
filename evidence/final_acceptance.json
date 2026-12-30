@@ -63,7 +63,7 @@
     },
     {
       "evidence": {
-        "dependencies": 19,
+        "dependencies": 20,
         "findings": 0
       },
       "name": "sources_and_licenses",
@@ -108,8 +108,8 @@
     },
     {
       "evidence": {
-        "artifact_hashes": 191,
-        "distributions": 19
+        "artifact_hashes": 270,
+        "distributions": 20
       },
       "name": "hashed_dependency_lock",
       "passed": true
@@ -140,8 +140,8 @@
     "passed": 5
   },
   "file_count": 1499,
-  "file_manifest_sha256": "cbcb79dbe44481405ba746375d9148e7de44b24e02edc93b0ee29c64d49604e9",
-  "generated_at": "2026-12-30T14:12:10.456332+00:00",
+  "file_manifest_sha256": "b570f6e8afd5ae1395fc6b3690db03ab4b1da92067f0fe645ac078d378b2172e",
+  "generated_at": "2026-12-30T14:24:07.395551+00:00",
   "local_docker_build_verified": false,
   "mutation_cases": 8,
   "reference_tests": {

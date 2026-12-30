@@ -3,7 +3,7 @@ VERIFIER_INTEGRITY: PASS (7 files)
 =================================== FAILURES ===================================
 _________________ test_legacy_payment_refund_and_fee_contract __________________
 
-service = <conftest.Service object at 0x1095cdf50>
+service = <conftest.Service object at 0x1073df290>
 
     def test_legacy_payment_refund_and_fee_contract(service):
         health = service.get("/health")
@@ -34,4 +34,4 @@ tests/cases/test_legacy_contract.py:17: AssertionError
 - generated xml file: /Users/bruceliu/projects/clawhunt-agent/deliverables/17748/evidence/clean_runs/run1/task/evidence/matrix/M4_BREAK_LEGACY_VIEW/task/evidence/junit.xml -
 =========================== short test summary info ============================
 FAILED tests/cases/test_legacy_contract.py::test_legacy_payment_refund_and_fee_contract
-1 failed, 9 passed in 7.07s
+1 failed, 9 passed in 7.09s

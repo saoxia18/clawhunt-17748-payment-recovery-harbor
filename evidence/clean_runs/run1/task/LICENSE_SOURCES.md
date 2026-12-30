@@ -17,9 +17,10 @@
 | certifi | MPL-2.0 |
 | packaging | Apache-2.0 OR BSD-2-Clause |
 | typing-extensions | PSF-2.0 |
+| greenlet | MIT AND PSF-2.0 |
 
 ## 素材与外部服务
 
-无图片、字体、音视频、外部数据包或付费素材。Docker 基础镜像为 `python:3.11-slim`，来源 Docker Hub，镜像内组件许可证由其上游项目分别提供；本题不把基础镜像再打包为独立交付物。
+无图片、字体、音视频、外部数据包或付费素材。Docker 基础镜像为 `python:3.11-slim`，来源 Docker Hub，镜像内组件许可证由其上游项目分别提供；本题不把基础镜像再打包为独立交付物。云端工作流使用 `actions/checkout@v4` 与 `actions/setup-python@v5`（均为 MIT），来源分别为对应 GitHub 官方仓库，仅用于 CI 检出代码与安装 Python，不作为运行时依赖打包。
 
 `scripts/pin_dependency_hashes.py` 仅在维护锁文件时访问 PyPI JSON API；正常安装后判分完全离线。公开 GitHub 仓库与 Release 仅用于交付同源源码和制品，不改变上述授权范围。

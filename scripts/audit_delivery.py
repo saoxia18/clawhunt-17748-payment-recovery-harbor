@@ -62,7 +62,7 @@ def main():
     graph = load("dependency-graph.json")
     check("milestone_graph", [node["id"] for node in graph.get("nodes", [])] == ["M0", "M1", "M2", "M3", "M4", "M5"], "M0-M5 with dependencies and checkpoints")
     license_report = load("licenses/report.json")
-    check("sources_and_licenses", license_report.get("status") == "passed" and license_report.get("dependency_count") == 19 and not license_report.get("findings"), {"dependencies": 19, "findings": 0})
+    check("sources_and_licenses", license_report.get("status") == "passed" and license_report.get("dependency_count") == 20 and not license_report.get("findings"), {"dependencies": 20, "findings": 0})
     clean = load("evidence/clean_runs/summary.json")
     clean_ok = clean.get("status") == "passed" and len(clean.get("runs", [])) == 3 and all(run.get("status") == "passed" and run.get("reference", {}).get("exit_code") == 0 and run.get("empty", {}).get("exit_code") != 0 and run.get("matrix", {}).get("exit_code") == 0 for run in clean.get("runs", []))
     check("three_clean_runs", clean_ok, {"runs": [{"run": run["run"], "status": run["status"], "reference_exit": run.get("reference", {}).get("exit_code"), "empty_exit": run.get("empty", {}).get("exit_code"), "matrix_exit": run.get("matrix", {}).get("exit_code")} for run in clean.get("runs", [])]})
@@ -74,7 +74,7 @@ def main():
             forbidden.append(relative)
     check("package_hygiene", not forbidden, {"forbidden": forbidden, "symlinks_rejected": True})
     lock_text = (ROOT / "environment" / "requirements.lock").read_text()
-    check("hashed_dependency_lock", lock_text.count("==") == 19 and lock_text.count("--hash=sha256:") >= 19, {"distributions": lock_text.count("=="), "artifact_hashes": lock_text.count("--hash=sha256:")})
+    check("hashed_dependency_lock", lock_text.count("==") == 20 and lock_text.count("--hash=sha256:") >= 20, {"distributions": lock_text.count("=="), "artifact_hashes": lock_text.count("--hash=sha256:")})
     docker = shutil.which("docker")
     manifest_lines = []
     for path, relative in package_files():

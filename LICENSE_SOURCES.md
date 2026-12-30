@@ -17,6 +17,7 @@
 | certifi | MPL-2.0 |
 | packaging | Apache-2.0 OR BSD-2-Clause |
 | typing-extensions | PSF-2.0 |
+| greenlet | MIT AND PSF-2.0 |
 
 ## 素材与外部服务
 

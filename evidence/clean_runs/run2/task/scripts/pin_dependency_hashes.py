@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = [
     "annotated-types", "anyio", "certifi", "click", "fastapi", "h11", "httpcore",
-    "httpx", "idna", "iniconfig", "packaging", "pluggy", "pydantic", "pydantic-core",
+    "greenlet", "httpx", "idna", "iniconfig", "packaging", "pluggy", "pydantic", "pydantic-core",
     "pytest", "sqlalchemy", "starlette", "typing-extensions", "uvicorn",
 ]
 

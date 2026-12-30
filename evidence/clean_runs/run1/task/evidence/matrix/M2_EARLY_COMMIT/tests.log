@@ -3,7 +3,7 @@ VERIFIER_INTEGRITY: PASS (7 files)
 =================================== FAILURES ===================================
 _ test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification] _
 
-service = <conftest.Service object at 0x108f10a90>
+service = <conftest.Service object at 0x10b207c50>
 point = 'after_ledger_before_notification'
 
     @pytest.mark.parametrize("point", [
@@ -25,7 +25,7 @@ E        +  where 500 = <Response [500 Internal Server Error]>.status_code
 tests/cases/test_recovery.py:19: AssertionError
 _ test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint] _
 
-service = <conftest.Service object at 0x10f00e4d0>
+service = <conftest.Service object at 0x10b29e950>
 point = 'after_notification_before_checkpoint'
 
     @pytest.mark.parametrize("point", [
@@ -47,7 +47,7 @@ E        +  where 500 = <Response [500 Internal Server Error]>.status_code
 tests/cases/test_recovery.py:19: AssertionError
 _____________ test_settled_batch_restart_completes_reconciliation ______________
 
-service = <conftest.Service object at 0x108eaf210>
+service = <conftest.Service object at 0x10b29f550>
 
     def test_settled_batch_restart_completes_reconciliation(service):
         assert service.post("/api/batches/B-00001/process", json={}).status_code == 200
@@ -62,7 +62,7 @@ service = <conftest.Service object at 0x108eaf210>
 tests/cases/test_recovery.py:39: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-service = <conftest.Service object at 0x108eaf210>, expected = 24
+service = <conftest.Service object at 0x10b29f550>, expected = 24
 settled = True, artifact = 'settled'
 
     def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
@@ -96,7 +96,7 @@ E         Use -v to get more diff
 tests/cases/conftest.py:110: AssertionError
 ______________ test_concurrent_process_and_recover_are_idempotent ______________
 
-service = <conftest.Service object at 0x10f007090>
+service = <conftest.Service object at 0x10b206cd0>
 
     def test_concurrent_process_and_recover_are_idempotent(service):
         def process(_):
@@ -105,9 +105,9 @@ service = <conftest.Service object at 0x10f007090>
         with ThreadPoolExecutor(max_workers=6) as pool:
             responses = list(pool.map(process, range(6)))
 >       assert all(response.status_code == 200 for response in responses), [r.text for r in responses]
-E       AssertionError: ['Internal Server Error', '{"id":"B-00001","expected_count":24,"status":"processed","checkpoint":{"last_sequence":24,"...econciled":false}', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error']
+E       AssertionError: ['Internal Server Error', 'Internal Server Error', 'Internal Server Error', 'Internal Server Error', '{"id":"B-00001",...ments":24,"duplicate_ledger_rows":0,"notifications":24,"missing_count":0,"reconciled":false}', 'Internal Server Error']
 E       assert False
-E        +  where False = all(<generator object test_concurrent_process_and_recover_are_idempotent.<locals>.<genexpr> at 0x108c63850>)
+E        +  where False = all(<generator object test_concurrent_process_and_recover_are_idempotent.<locals>.<genexpr> at 0x10b0805f0>)
 
 tests/cases/test_recovery.py:52: AssertionError
 - generated xml file: /Users/bruceliu/projects/clawhunt-agent/deliverables/17748/evidence/clean_runs/run1/task/evidence/matrix/M2_EARLY_COMMIT/task/evidence/junit.xml -
@@ -116,4 +116,4 @@ FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly
 FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]
 FAILED tests/cases/test_recovery.py::test_settled_batch_restart_completes_reconciliation
 FAILED tests/cases/test_recovery.py::test_concurrent_process_and_recover_are_idempotent
-4 failed, 6 passed in 6.96s
+4 failed, 6 passed in 6.98s

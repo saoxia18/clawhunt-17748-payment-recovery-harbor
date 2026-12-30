@@ -1,12 +1,12 @@
 {
   "ai_training_evaluation_modification_allowed": true,
-  "dependency_count": 19,
+  "dependency_count": 20,
   "external_assets": [],
-  "files_scanned": 375,
+  "files_scanned": 378,
   "findings": [],
-  "generated_at": "2026-12-30T14:12:10.155756+00:00",
+  "generated_at": "2026-12-30T14:24:07.040767+00:00",
   "original_license": "MIT",
-  "requirements_sha256": "0c573e4d2bdc7a586cc9b45139ba1ff5f6bbc5102bd085af9f744d20cb00efeb",
+  "requirements_sha256": "00ff19dc6e27f5a58458b283b389701bc866fea4764666c4748db7387da9966d",
   "status": "passed",
   "synthetic_data_only": true,
   "verified_dependencies": [
@@ -49,6 +49,14 @@
       "source": "https://pypi.org/project/fastapi/0.115.6/",
       "spdx": "MIT",
       "version": "0.115.6"
+    },
+    {
+      "installed_spdx": "MIT AND PSF-2.0",
+      "installed_version": "3.5.6",
+      "name": "greenlet",
+      "source": "https://pypi.org/project/greenlet/3.5.6/",
+      "spdx": "MIT AND PSF-2.0",
+      "version": "3.5.6"
     },
     {
       "installed_spdx": "MIT",

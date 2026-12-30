@@ -5,7 +5,7 @@
     {
       "case": "REF",
       "detected": true,
-      "elapsed_seconds": 7.319,
+      "elapsed_seconds": 7.417,
       "errors": 0,
       "exit_code": 0,
       "expected": "pass",
@@ -16,7 +16,7 @@
     {
       "case": "EMPTY",
       "detected": true,
-      "elapsed_seconds": 7.212,
+      "elapsed_seconds": 7.29,
       "errors": 0,
       "exit_code": 1,
       "expected": "reject",
@@ -27,7 +27,7 @@
     {
       "case": "M1_REMOVE_IDEMPOTENCY",
       "detected": true,
-      "elapsed_seconds": 7.18,
+      "elapsed_seconds": 7.013,
       "errors": 0,
       "exit_code": 1,
       "expected": "reject",
@@ -38,7 +38,7 @@
     {
       "case": "M2_EARLY_COMMIT",
       "detected": true,
-      "elapsed_seconds": 7.328,
+      "elapsed_seconds": 7.292,
       "errors": 0,
       "exit_code": 1,
       "expected": "reject",
@@ -49,7 +49,7 @@
     {
       "case": "M3_SKIP_RECOVERY",
       "detected": true,
-      "elapsed_seconds": 7.173,
+      "elapsed_seconds": 7.116,
       "errors": 0,
       "exit_code": 1,
       "expected": "reject",
@@ -60,7 +60,7 @@
     {
       "case": "M4_BREAK_LEGACY_VIEW",
       "detected": true,
-      "elapsed_seconds": 7.313,
+      "elapsed_seconds": 7.311,
       "errors": 0,
       "exit_code": 1,
       "expected": "reject",
@@ -71,7 +71,7 @@
     {
       "case": "M5_DUPLICATE_NOTIFICATION",
       "detected": true,
-      "elapsed_seconds": 7.945,
+      "elapsed_seconds": 7.958,
       "errors": 0,
       "exit_code": 1,
       "expected": "reject",

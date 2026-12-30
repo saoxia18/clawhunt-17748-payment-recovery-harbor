@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.sqlite
+.DS_Store
+environment/app/recovery.db
+evidence/clean_runs/*/task/.venv/

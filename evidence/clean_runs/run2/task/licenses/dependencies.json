@@ -1,0 +1,21 @@
+[
+  {"name":"annotated-types","version":"0.9.0","spdx":"MIT"},
+  {"name":"anyio","version":"4.17.0","spdx":"MIT"},
+  {"name":"certifi","version":"2026.11.20","spdx":"MPL-2.0"},
+  {"name":"click","version":"8.5.1","spdx":"BSD-3-Clause"},
+  {"name":"fastapi","version":"0.115.6","spdx":"MIT"},
+  {"name":"h11","version":"0.16.0","spdx":"MIT"},
+  {"name":"httpcore","version":"1.0.9","spdx":"BSD-3-Clause"},
+  {"name":"httpx","version":"0.28.1","spdx":"BSD-3-Clause"},
+  {"name":"idna","version":"3.22","spdx":"BSD-3-Clause"},
+  {"name":"iniconfig","version":"2.3.1","spdx":"MIT"},
+  {"name":"packaging","version":"26.4","spdx":"Apache-2.0 OR BSD-2-Clause"},
+  {"name":"pluggy","version":"1.7.0","spdx":"MIT"},
+  {"name":"pydantic","version":"2.10.4","spdx":"MIT"},
+  {"name":"pydantic-core","version":"2.27.2","spdx":"MIT"},
+  {"name":"pytest","version":"8.3.4","spdx":"MIT"},
+  {"name":"sqlalchemy","version":"2.0.36","spdx":"MIT"},
+  {"name":"starlette","version":"0.41.3","spdx":"BSD-3-Clause"},
+  {"name":"typing-extensions","version":"4.16.0","spdx":"PSF-2.0"},
+  {"name":"uvicorn","version":"0.34.0","spdx":"BSD-3-Clause"}
+]

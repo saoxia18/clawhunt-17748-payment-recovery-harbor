@@ -1,0 +1,7 @@
+cd trial/workspace
+PYTHON="/Users/bruceliu/projects/clawhunt-agent/deliverables/17748/.venv/bin/python" kimi -p "$(cat ../prompt.md)" --output-format stream-json > ../output.jsonl 2> ../run/stderr.log
+
+独立复核：
+PYTHON="/Users/bruceliu/projects/clawhunt-agent/deliverables/17748/.venv/bin/python" bash tests/test.sh > ../run/recheck.log 2>&1
+
+第一次不兼容调用保留在 trial/run/attempt1.*；真实退出码与模型用量汇总见 score.json。

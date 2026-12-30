@@ -1,0 +1,200 @@
+VERIFIER_INTEGRITY: PASS (7 files)
+....FFFF..                                                               [100%]
+=================================== FAILURES ===================================
+____ test_process_crash_restart_recovers_exactly_once[before_ledger_commit] ____
+
+service = <conftest.Service object at 0x10baa3390>
+point = 'before_ledger_commit'
+
+    @pytest.mark.parametrize("point", [
+        "before_ledger_commit",
+        "after_ledger_before_notification",
+        "after_notification_before_checkpoint",
+    ])
+    def test_process_crash_restart_recovers_exactly_once(service, point):
+        crashed = service.post("/api/batches/B-00001/process", json={"crash_point": point})
+        assert crashed.status_code == 500
+        assert crashed.json()["crash_point"] == point
+        service.restart()
+        recovered = service.post("/api/batches/B-00001/recover")
+        assert recovered.status_code == 200, recovered.text
+>       assert_consistency(service, artifact=point)
+
+tests/cases/test_recovery.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+service = <conftest.Service object at 0x10baa3390>, expected = 24
+settled = False, artifact = 'before_ledger_commit'
+
+    def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
+        payments = query(service, "SELECT count(*) FROM payments WHERE refund_of_id IS NULL")[0][0]
+        ledger = query(service, "SELECT payment_id, ledger_type, count(*) FROM ledger_entries GROUP BY payment_id, ledger_type")
+        bad_ledger = query(service, """
+            SELECT l.payment_id, l.ledger_type, l.amount_cents, p.amount_cents, p.fee_cents
+            FROM ledger_entries l JOIN payments p ON p.id = l.payment_id
+            WHERE p.refund_of_id IS NOT NULL OR
+              (l.ledger_type = 'merchant' AND l.amount_cents != p.amount_cents - p.fee_cents) OR
+              (l.ledger_type = 'fee' AND l.amount_cents != p.fee_cents) OR
+              l.ledger_type NOT IN ('merchant', 'fee')
+        """)
+        notifications = query(service, "SELECT notification_key, event_id, count(*) FROM notifications GROUP BY notification_key, event_id")
+        outbox = query(service, "SELECT event_id, status, count(*) FROM outbox_events GROUP BY event_id, status")
+        checkpoint = query(service, "SELECT last_sequence, processed_count, status FROM checkpoints WHERE batch_id='B-00001'")
+        batch = query(service, "SELECT status FROM batches WHERE id='B-00001'")
+        assert payments == expected
+>       assert len(ledger) == expected * 2, ledger
+E       AssertionError: []
+E       assert 0 == (24 * 2)
+E        +  where 0 = len([])
+
+tests/cases/conftest.py:105: AssertionError
+_ test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification] _
+
+service = <conftest.Service object at 0x10ba26290>
+point = 'after_ledger_before_notification'
+
+    @pytest.mark.parametrize("point", [
+        "before_ledger_commit",
+        "after_ledger_before_notification",
+        "after_notification_before_checkpoint",
+    ])
+    def test_process_crash_restart_recovers_exactly_once(service, point):
+        crashed = service.post("/api/batches/B-00001/process", json={"crash_point": point})
+        assert crashed.status_code == 500
+        assert crashed.json()["crash_point"] == point
+        service.restart()
+        recovered = service.post("/api/batches/B-00001/recover")
+        assert recovered.status_code == 200, recovered.text
+>       assert_consistency(service, artifact=point)
+
+tests/cases/test_recovery.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+service = <conftest.Service object at 0x10ba26290>, expected = 24
+settled = False, artifact = 'after_ledger_before_notification'
+
+    def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
+        payments = query(service, "SELECT count(*) FROM payments WHERE refund_of_id IS NULL")[0][0]
+        ledger = query(service, "SELECT payment_id, ledger_type, count(*) FROM ledger_entries GROUP BY payment_id, ledger_type")
+        bad_ledger = query(service, """
+            SELECT l.payment_id, l.ledger_type, l.amount_cents, p.amount_cents, p.fee_cents
+            FROM ledger_entries l JOIN payments p ON p.id = l.payment_id
+            WHERE p.refund_of_id IS NOT NULL OR
+              (l.ledger_type = 'merchant' AND l.amount_cents != p.amount_cents - p.fee_cents) OR
+              (l.ledger_type = 'fee' AND l.amount_cents != p.fee_cents) OR
+              l.ledger_type NOT IN ('merchant', 'fee')
+        """)
+        notifications = query(service, "SELECT notification_key, event_id, count(*) FROM notifications GROUP BY notification_key, event_id")
+        outbox = query(service, "SELECT event_id, status, count(*) FROM outbox_events GROUP BY event_id, status")
+        checkpoint = query(service, "SELECT last_sequence, processed_count, status FROM checkpoints WHERE batch_id='B-00001'")
+        batch = query(service, "SELECT status FROM batches WHERE id='B-00001'")
+        assert payments == expected
+>       assert len(ledger) == expected * 2, ledger
+E       AssertionError: [(1, 'fee', 1), (1, 'merchant', 1)]
+E       assert 2 == (24 * 2)
+E        +  where 2 = len([(1, 'fee', 1), (1, 'merchant', 1)])
+
+tests/cases/conftest.py:105: AssertionError
+_ test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint] _
+
+service = <conftest.Service object at 0x10bb00b10>
+point = 'after_notification_before_checkpoint'
+
+    @pytest.mark.parametrize("point", [
+        "before_ledger_commit",
+        "after_ledger_before_notification",
+        "after_notification_before_checkpoint",
+    ])
+    def test_process_crash_restart_recovers_exactly_once(service, point):
+        crashed = service.post("/api/batches/B-00001/process", json={"crash_point": point})
+        assert crashed.status_code == 500
+        assert crashed.json()["crash_point"] == point
+        service.restart()
+        recovered = service.post("/api/batches/B-00001/recover")
+        assert recovered.status_code == 200, recovered.text
+>       assert_consistency(service, artifact=point)
+
+tests/cases/test_recovery.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+service = <conftest.Service object at 0x10bb00b10>, expected = 24
+settled = False, artifact = 'after_notification_before_checkpoint'
+
+    def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
+        payments = query(service, "SELECT count(*) FROM payments WHERE refund_of_id IS NULL")[0][0]
+        ledger = query(service, "SELECT payment_id, ledger_type, count(*) FROM ledger_entries GROUP BY payment_id, ledger_type")
+        bad_ledger = query(service, """
+            SELECT l.payment_id, l.ledger_type, l.amount_cents, p.amount_cents, p.fee_cents
+            FROM ledger_entries l JOIN payments p ON p.id = l.payment_id
+            WHERE p.refund_of_id IS NOT NULL OR
+              (l.ledger_type = 'merchant' AND l.amount_cents != p.amount_cents - p.fee_cents) OR
+              (l.ledger_type = 'fee' AND l.amount_cents != p.fee_cents) OR
+              l.ledger_type NOT IN ('merchant', 'fee')
+        """)
+        notifications = query(service, "SELECT notification_key, event_id, count(*) FROM notifications GROUP BY notification_key, event_id")
+        outbox = query(service, "SELECT event_id, status, count(*) FROM outbox_events GROUP BY event_id, status")
+        checkpoint = query(service, "SELECT last_sequence, processed_count, status FROM checkpoints WHERE batch_id='B-00001'")
+        batch = query(service, "SELECT status FROM batches WHERE id='B-00001'")
+        assert payments == expected
+>       assert len(ledger) == expected * 2, ledger
+E       AssertionError: [(1, 'fee', 1), (1, 'merchant', 1)]
+E       assert 2 == (24 * 2)
+E        +  where 2 = len([(1, 'fee', 1), (1, 'merchant', 1)])
+
+tests/cases/conftest.py:105: AssertionError
+_____________ test_settled_batch_restart_completes_reconciliation ______________
+
+service = <conftest.Service object at 0x10bb20990>
+
+    def test_settled_batch_restart_completes_reconciliation(service):
+        assert service.post("/api/batches/B-00001/process", json={}).status_code == 200
+        crashed = service.post("/api/batches/B-00001/settle", json={"crash_point": "after_settlement_before_checkpoint"})
+        assert crashed.status_code == 500
+        service.restart()
+        assert service.get("/api/batches/B-00001").json()["reconciled"] is False
+        recovered = service.post("/api/batches/B-00001/recover")
+        assert recovered.status_code == 200
+>       assert_consistency(service, settled=True, artifact="settled")
+
+tests/cases/test_recovery.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+service = <conftest.Service object at 0x10bb20990>, expected = 24
+settled = True, artifact = 'settled'
+
+    def assert_consistency(service, expected=24, settled=False, artifact="consistency"):
+        payments = query(service, "SELECT count(*) FROM payments WHERE refund_of_id IS NULL")[0][0]
+        ledger = query(service, "SELECT payment_id, ledger_type, count(*) FROM ledger_entries GROUP BY payment_id, ledger_type")
+        bad_ledger = query(service, """
+            SELECT l.payment_id, l.ledger_type, l.amount_cents, p.amount_cents, p.fee_cents
+            FROM ledger_entries l JOIN payments p ON p.id = l.payment_id
+            WHERE p.refund_of_id IS NOT NULL OR
+              (l.ledger_type = 'merchant' AND l.amount_cents != p.amount_cents - p.fee_cents) OR
+              (l.ledger_type = 'fee' AND l.amount_cents != p.fee_cents) OR
+              l.ledger_type NOT IN ('merchant', 'fee')
+        """)
+        notifications = query(service, "SELECT notification_key, event_id, count(*) FROM notifications GROUP BY notification_key, event_id")
+        outbox = query(service, "SELECT event_id, status, count(*) FROM outbox_events GROUP BY event_id, status")
+        checkpoint = query(service, "SELECT last_sequence, processed_count, status FROM checkpoints WHERE batch_id='B-00001'")
+        batch = query(service, "SELECT status FROM batches WHERE id='B-00001'")
+        assert payments == expected
+        assert len(ledger) == expected * 2, ledger
+        assert all(row[2] == 1 for row in ledger), ledger
+        assert not bad_ledger, bad_ledger
+        assert len(notifications) == expected and all(row[2] == 1 for row in notifications), notifications
+        assert len(outbox) == expected and all(row[1] == "sent" and row[2] == 1 for row in outbox), outbox
+>       assert checkpoint == [(expected, expected, "reconciled" if settled else "processing")], checkpoint
+E       AssertionError: [(24, 24, 'processing')]
+E       assert [(24, 24, 'processing')] == [(24, 24, 'reconciled')]
+E         
+E         At index 0 diff: (24, 24, 'processing') != (24, 24, 'reconciled')
+E         Use -v to get more diff
+
+tests/cases/conftest.py:110: AssertionError
+- generated xml file: /Users/bruceliu/projects/clawhunt-agent/deliverables/17748/evidence/matrix/M3_SKIP_RECOVERY/task/evidence/junit.xml -
+=========================== short test summary info ============================
+FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly_once[before_ledger_commit]
+FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification]
+FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]
+FAILED tests/cases/test_recovery.py::test_settled_batch_restart_completes_reconciliation
+4 failed, 6 passed in 6.99s

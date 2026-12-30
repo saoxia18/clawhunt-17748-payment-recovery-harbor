@@ -1,0 +1,82 @@
+from sqlalchemy import Column, Integer, String
+
+from .db import Base
+
+
+class Batch(Base):
+    __tablename__ = "batches"
+
+    id = Column(String, primary_key=True)
+    expected_count = Column(Integer, nullable=False)
+    status = Column(String, nullable=False, default="new")
+    created_at = Column(String, nullable=False)
+
+
+class Payment(Base):
+    __tablename__ = "payments"
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    batch_id = Column(String, nullable=False, index=True)
+    external_id = Column(String, nullable=False, unique=True)
+    sequence = Column(Integer, nullable=False)
+    amount_cents = Column(Integer, nullable=False)
+    fee_cents = Column(Integer, nullable=False)
+    status = Column(String, nullable=False, default="authorized")
+    refund_of_id = Column(Integer, nullable=True)
+    created_at = Column(String, nullable=False)
+
+
+class LedgerEntry(Base):
+    __tablename__ = "ledger_entries"
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    batch_id = Column(String, nullable=False, index=True)
+    payment_id = Column(Integer, nullable=False, index=True)
+    ledger_type = Column(String, nullable=False)
+    amount_cents = Column(Integer, nullable=False)
+    created_at = Column(String, nullable=False)
+
+
+class OutboxEvent(Base):
+    __tablename__ = "outbox_events"
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    event_id = Column(String, nullable=False)
+    batch_id = Column(String, nullable=False, index=True)
+    payment_id = Column(Integer, nullable=False, index=True)
+    event_type = Column(String, nullable=False)
+    payload_json = Column(String, nullable=False)
+    status = Column(String, nullable=False, default="pending")
+    attempts = Column(Integer, nullable=False, default=0)
+    sent_at = Column(String, nullable=True)
+
+
+class Notification(Base):
+    __tablename__ = "notifications"
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    notification_key = Column(String, nullable=False)
+    batch_id = Column(String, nullable=False, index=True)
+    event_id = Column(String, nullable=False)
+    payload_json = Column(String, nullable=False)
+    sent_at = Column(String, nullable=False)
+
+
+class Checkpoint(Base):
+    __tablename__ = "checkpoints"
+
+    batch_id = Column(String, primary_key=True)
+    last_sequence = Column(Integer, nullable=False, default=0)
+    processed_count = Column(Integer, nullable=False, default=0)
+    status = Column(String, nullable=False, default="processing")
+    updated_at = Column(String, nullable=False)
+
+
+class RecoveryEvent(Base):
+    __tablename__ = "recovery_events"
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    batch_id = Column(String, nullable=False, index=True)
+    event_type = Column(String, nullable=False)
+    payload_json = Column(String, nullable=False)
+    created_at = Column(String, nullable=False)

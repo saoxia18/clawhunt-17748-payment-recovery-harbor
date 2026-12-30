@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "score": 1.0,
+  "independent_workspace": "trial/workspace",
+  "reference_solution_provided": false,
+  "provider": "managed:kimi-code",
+  "model": "kimi-code/k3.2-flash",
+  "model_version_disclosed_by_provider": null,
+  "cli_version": "2.10.2",
+  "session_id": "session_f9e4f4eb-bd91-4e4b-95dd-7b9a4264eabc",
+  "started_at": "2026-12-30T13:49:59.670Z",
+  "ended_at": "2026-12-30T13:53:30.959Z",
+  "wall_seconds": 211.289,
+  "usage_span_seconds": 206.078,
+  "usage_records": 11,
+  "token_usage": {
+    "inputOther": 42782,
+    "output": 23537,
+    "inputCacheRead": 397329,
+    "inputCacheCreation": 0,
+    "total_including_cache_read": 463648
+  },
+  "attempts": [
+    {"attempt": 1, "command_compatible": false, "exit_code": 1, "error": "Cannot combine --prompt with --auto", "model_invoked": false},
+    {"attempt": 2, "command_compatible": true, "exit_code": 0, "model_invoked": true, "output": "trial/output.jsonl"}
+  ],
+  "independent_recheck": {
+    "command": "PYTHON=<locked-python> bash tests/test.sh",
+    "exit_code": 0,
+    "tests": 10,
+    "passed": 10,
+    "failed": 0,
+    "elapsed_seconds": 7.05,
+    "verifier_integrity": "passed",
+    "log": "trial/run/recheck.log"
+  },
+  "modified_application_files": ["db.py", "models.py", "notification.py", "recovery.py", "repository.py"],
+  "known_limitations": ["进程内同批次串行化；未进行多 uvicorn 实例共享同一 SQLite 文件的压测。"]
+}

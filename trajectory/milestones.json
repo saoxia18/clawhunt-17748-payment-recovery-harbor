@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "completed_at": "2026-12-30T13:47:43.613768+00:00",
+      "evidence": "evidence/empty.log",
+      "id": "M0"
+    },
+    {
+      "completed_at": "2026-12-30T13:57:41.391195+00:00",
+      "evidence": "evidence/recovery-timeline.json",
+      "id": "M1"
+    },
+    {
+      "completed_at": "2026-12-30T13:57:41.391420+00:00",
+      "evidence": "evidence/ref.log",
+      "id": "M2"
+    },
+    {
+      "completed_at": "2026-12-30T13:57:41.391369+00:00",
+      "evidence": "evidence/sqlite-direct-audit.json",
+      "id": "M3"
+    },
+    {
+      "completed_at": "2026-12-30T13:57:41.391420+00:00",
+      "evidence": "evidence/junit.xml",
+      "id": "M4"
+    },
+    {
+      "completed_at": "2026-12-30T14:11:03.733740+00:00",
+      "evidence": "evidence/clean_runs/summary.json",
+      "id": "M5",
+      "trial_token_usage": {
+        "inputCacheCreation": 0,
+        "inputCacheRead": 397329,
+        "inputOther": 42782,
+        "output": 23537,
+        "total_including_cache_read": 463648
+      },
+      "trial_wall_seconds": 211.289
+    }
+  ],
+  "note": "\u5236\u4f5c\u8bc1\u636e\u65f6\u95f4\uff0c\u4e0d\u662f\u865a\u6784\u7684\u72ec\u7acb\u4f5c\u7b54\u8017\u65f6\uff1b\u9884\u8ba1\u4f5c\u7b54\u9884\u7b97\u89c1 milestones.md\u3002"
+}

@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "estimated_total_hours": [6, 10],
+  "nodes": [
+    {"id": "M0", "title": "复现两个故障", "depends_on": [], "estimated_hours": 1, "checkpoint": "空提交恢复测试失败", "evidence": "evidence/empty.log"},
+    {"id": "M1", "title": "建立故障时间线和台账不变量", "depends_on": ["M0"], "estimated_hours": 2, "checkpoint": "时间线与 SQLite 不变量可直查", "evidence": "evidence/recovery-timeline.json"},
+    {"id": "M2", "title": "原子结算与幂等", "depends_on": ["M1"], "estimated_hours": 2, "checkpoint": "三类 process 崩溃恢复及并发通过", "evidence": "evidence/junit.xml"},
+    {"id": "M3", "title": "恢复扫描和通知重放", "depends_on": ["M2"], "estimated_hours": 2, "checkpoint": "settled 后补对账且通知不重复", "evidence": "evidence/sqlite-direct-audit.json"},
+    {"id": "M4", "title": "旧契约回归", "depends_on": ["M0"], "estimated_hours": 1, "checkpoint": "支付、退款、费用和 50,000 条种子通过", "evidence": "evidence/junit.xml"},
+    {"id": "M5", "title": "独立判分、模型试做与反作弊", "depends_on": ["M2", "M3", "M4"], "estimated_hours": 2, "checkpoint": "参考解通过，空提交和六类变异失败，三次干净复跑与授权核验通过", "evidence": "evidence/final_acceptance.json"}
+  ]
+}

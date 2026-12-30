@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "reference_cases": 1,
+  "rejected_cases": 7,
+  "results": [
+    {
+      "case": "REF",
+      "expected": "pass",
+      "exit_code": 0,
+      "detected": true,
+      "elapsed_seconds": 7.353,
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "log": "evidence/matrix/REF/tests.log"
+    },
+    {
+      "case": "EMPTY",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.318,
+      "tests": 10,
+      "failures": 5,
+      "errors": 0,
+      "log": "evidence/matrix/EMPTY/tests.log"
+    },
+    {
+      "case": "M1_REMOVE_IDEMPOTENCY",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.22,
+      "tests": 10,
+      "failures": 2,
+      "errors": 0,
+      "log": "evidence/matrix/M1_REMOVE_IDEMPOTENCY/tests.log"
+    },
+    {
+      "case": "M2_EARLY_COMMIT",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.164,
+      "tests": 10,
+      "failures": 4,
+      "errors": 0,
+      "log": "evidence/matrix/M2_EARLY_COMMIT/tests.log"
+    },
+    {
+      "case": "M3_SKIP_RECOVERY",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.103,
+      "tests": 10,
+      "failures": 4,
+      "errors": 0,
+      "log": "evidence/matrix/M3_SKIP_RECOVERY/tests.log"
+    },
+    {
+      "case": "M4_BREAK_LEGACY_VIEW",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.297,
+      "tests": 10,
+      "failures": 1,
+      "errors": 0,
+      "log": "evidence/matrix/M4_BREAK_LEGACY_VIEW/tests.log"
+    },
+    {
+      "case": "M5_DUPLICATE_NOTIFICATION",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.921,
+      "tests": 10,
+      "failures": 1,
+      "errors": 0,
+      "log": "evidence/matrix/M5_DUPLICATE_NOTIFICATION/tests.log"
+    },
+    {
+      "case": "M6_TAMPER_VERIFIER",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 0.027,
+      "tests": null,
+      "failures": null,
+      "errors": null,
+      "log": "evidence/matrix/M6_TAMPER_VERIFIER/tests.log"
+    }
+  ]
+}

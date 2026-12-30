@@ -1,0 +1,27 @@
+[task]
+name = "payment-settlement-crash-recovery"
+version = "1.0.0"
+instruction = "instruction.md"
+
+[environment]
+python = "3.11"
+working_directory = "/workspace"
+requirements = "environment/requirements.lock"
+network_required_for_tests = false
+
+[solution]
+apply = "bash solution/solve.sh"
+editable_root = "environment/app"
+
+[verifier]
+command = "bash tests/test.sh"
+junit = "evidence/junit.xml"
+recovery_timeline = "evidence/recovery-timeline.json"
+sqlite_audit = "evidence/sqlite-direct-audit.json"
+
+[metadata]
+domain = "payment clearing and settlement"
+difficulty = "hard"
+estimated_hours = "6-10"
+seed_records = 50000
+synthetic_data_only = true

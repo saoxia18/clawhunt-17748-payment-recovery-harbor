@@ -1,0 +1,29 @@
+name: verify
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install hashed dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --disable-pip-version-check --require-hashes -r environment/requirements.lock
+      - name: Run reference, empty and mutation acceptance
+        run: bash scripts/verify_all.sh
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t clawhunt-17748-payment-recovery -f environment/Dockerfile .
+      - name: Run reference solution in container
+        run: docker run --rm clawhunt-17748-payment-recovery

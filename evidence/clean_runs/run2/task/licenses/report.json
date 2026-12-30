@@ -1,0 +1,166 @@
+{
+  "ai_training_evaluation_modification_allowed": true,
+  "dependency_count": 19,
+  "external_assets": [],
+  "files_scanned": 329,
+  "findings": [],
+  "generated_at": "2026-12-30T14:09:48.946229+00:00",
+  "original_license": "MIT",
+  "requirements_sha256": "0c573e4d2bdc7a586cc9b45139ba1ff5f6bbc5102bd085af9f744d20cb00efeb",
+  "status": "passed",
+  "synthetic_data_only": true,
+  "verified_dependencies": [
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "0.9.0",
+      "name": "annotated-types",
+      "source": "https://pypi.org/project/annotated-types/0.9.0/",
+      "spdx": "MIT",
+      "version": "0.9.0"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "4.17.0",
+      "name": "anyio",
+      "source": "https://pypi.org/project/anyio/4.17.0/",
+      "spdx": "MIT",
+      "version": "4.17.0"
+    },
+    {
+      "installed_spdx": "MPL-2.0",
+      "installed_version": "2026.11.20",
+      "name": "certifi",
+      "source": "https://pypi.org/project/certifi/2026.11.20/",
+      "spdx": "MPL-2.0",
+      "version": "2026.11.20"
+    },
+    {
+      "installed_spdx": "BSD-3-Clause",
+      "installed_version": "8.5.1",
+      "name": "click",
+      "source": "https://pypi.org/project/click/8.5.1/",
+      "spdx": "BSD-3-Clause",
+      "version": "8.5.1"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "0.115.6",
+      "name": "fastapi",
+      "source": "https://pypi.org/project/fastapi/0.115.6/",
+      "spdx": "MIT",
+      "version": "0.115.6"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "0.16.0",
+      "name": "h11",
+      "source": "https://pypi.org/project/h11/0.16.0/",
+      "spdx": "MIT",
+      "version": "0.16.0"
+    },
+    {
+      "installed_spdx": "BSD-3-Clause",
+      "installed_version": "1.0.9",
+      "name": "httpcore",
+      "source": "https://pypi.org/project/httpcore/1.0.9/",
+      "spdx": "BSD-3-Clause",
+      "version": "1.0.9"
+    },
+    {
+      "installed_spdx": "BSD-3-Clause",
+      "installed_version": "0.28.1",
+      "name": "httpx",
+      "source": "https://pypi.org/project/httpx/0.28.1/",
+      "spdx": "BSD-3-Clause",
+      "version": "0.28.1"
+    },
+    {
+      "installed_spdx": "BSD-3-Clause",
+      "installed_version": "3.22",
+      "name": "idna",
+      "source": "https://pypi.org/project/idna/3.22/",
+      "spdx": "BSD-3-Clause",
+      "version": "3.22"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "2.3.1",
+      "name": "iniconfig",
+      "source": "https://pypi.org/project/iniconfig/2.3.1/",
+      "spdx": "MIT",
+      "version": "2.3.1"
+    },
+    {
+      "installed_spdx": "Apache-2.0 OR BSD-2-Clause",
+      "installed_version": "26.4",
+      "name": "packaging",
+      "source": "https://pypi.org/project/packaging/26.4/",
+      "spdx": "Apache-2.0 OR BSD-2-Clause",
+      "version": "26.4"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "1.7.0",
+      "name": "pluggy",
+      "source": "https://pypi.org/project/pluggy/1.7.0/",
+      "spdx": "MIT",
+      "version": "1.7.0"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "2.10.4",
+      "name": "pydantic",
+      "source": "https://pypi.org/project/pydantic/2.10.4/",
+      "spdx": "MIT",
+      "version": "2.10.4"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "2.27.2",
+      "name": "pydantic-core",
+      "source": "https://pypi.org/project/pydantic-core/2.27.2/",
+      "spdx": "MIT",
+      "version": "2.27.2"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "8.3.4",
+      "name": "pytest",
+      "source": "https://pypi.org/project/pytest/8.3.4/",
+      "spdx": "MIT",
+      "version": "8.3.4"
+    },
+    {
+      "installed_spdx": "MIT",
+      "installed_version": "2.0.36",
+      "name": "sqlalchemy",
+      "source": "https://pypi.org/project/sqlalchemy/2.0.36/",
+      "spdx": "MIT",
+      "version": "2.0.36"
+    },
+    {
+      "installed_spdx": "BSD-3-Clause",
+      "installed_version": "0.41.3",
+      "name": "starlette",
+      "source": "https://pypi.org/project/starlette/0.41.3/",
+      "spdx": "BSD-3-Clause",
+      "version": "0.41.3"
+    },
+    {
+      "installed_spdx": "PSF-2.0",
+      "installed_version": "4.16.0",
+      "name": "typing-extensions",
+      "source": "https://pypi.org/project/typing-extensions/4.16.0/",
+      "spdx": "PSF-2.0",
+      "version": "4.16.0"
+    },
+    {
+      "installed_spdx": "BSD-3-Clause",
+      "installed_version": "0.34.0",
+      "name": "uvicorn",
+      "source": "https://pypi.org/project/uvicorn/0.34.0/",
+      "spdx": "BSD-3-Clause",
+      "version": "0.34.0"
+    }
+  ]
+}

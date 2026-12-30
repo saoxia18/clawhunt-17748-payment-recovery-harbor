@@ -1,0 +1,153 @@
+{
+  "checks": [
+    {
+      "evidence": {
+        "missing": [],
+        "required_count": 26
+      },
+      "name": "required_files",
+      "passed": true
+    },
+    {
+      "evidence": "environment contains intentional defects; solution/reference contains fixes",
+      "name": "initial_and_reference_distinct",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "log": "evidence/ref.log",
+        "passed": 10,
+        "tests": 10
+      },
+      "name": "reference_tests",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "failed": 5,
+        "log": "evidence/empty.log",
+        "tests": 10
+      },
+      "name": "empty_rejected",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "cases": 8,
+        "reference_pass": 1,
+        "rejected": 7
+      },
+      "name": "mutation_matrix",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "model": "kimi-code/k3.2-flash",
+        "passed": "10/10",
+        "token_usage": {
+          "inputCacheCreation": 0,
+          "inputCacheRead": 397329,
+          "inputOther": 42782,
+          "output": 23537,
+          "total_including_cache_read": 463648
+        },
+        "wall_seconds": 211.289
+      },
+      "name": "independent_model_trial",
+      "passed": true
+    },
+    {
+      "evidence": "M0-M5 with dependencies and checkpoints",
+      "name": "milestone_graph",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "dependencies": 19,
+        "findings": 0
+      },
+      "name": "sources_and_licenses",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "runs": [
+          {
+            "empty_exit": 1,
+            "matrix_exit": 0,
+            "reference_exit": 0,
+            "run": 1,
+            "status": "passed"
+          },
+          {
+            "empty_exit": 1,
+            "matrix_exit": 0,
+            "reference_exit": 0,
+            "run": 2,
+            "status": "passed"
+          },
+          {
+            "empty_exit": 1,
+            "matrix_exit": 0,
+            "reference_exit": 0,
+            "run": 3,
+            "status": "passed"
+          }
+        ]
+      },
+      "name": "three_clean_runs",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "forbidden": [],
+        "symlinks_rejected": true
+      },
+      "name": "package_hygiene",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "artifact_hashes": 191,
+        "distributions": 19
+      },
+      "name": "hashed_dependency_lock",
+      "passed": true
+    }
+  ],
+  "clean_run_exit_codes": [
+    {
+      "empty": 1,
+      "matrix": 0,
+      "reference": 0
+    },
+    {
+      "empty": 1,
+      "matrix": 0,
+      "reference": 0
+    },
+    {
+      "empty": 1,
+      "matrix": 0,
+      "reference": 0
+    }
+  ],
+  "docker_cli_available": false,
+  "docker_note": "本机无 Docker CLI；本地已验证 Python 3.11 锁定依赖的三次干净复跑。云端 Docker 实际结果另见公开仓库 Actions，不在此预先宣称。",
+  "empty_submission": {
+    "exit_code": 1,
+    "failed": 5,
+    "passed": 5
+  },
+  "file_count": 1499,
+  "file_manifest_sha256": "cbcb79dbe44481405ba746375d9148e7de44b24e02edc93b0ee29c64d49604e9",
+  "generated_at": "2026-12-30T14:12:10.456332+00:00",
+  "local_docker_build_verified": false,
+  "mutation_cases": 8,
+  "reference_tests": {
+    "count": 10,
+    "passed": 10
+  },
+  "status": "passed",
+  "task_id": 17748
+}

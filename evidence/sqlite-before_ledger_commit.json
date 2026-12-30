@@ -1,0 +1,15 @@
+{
+  "batch": "processed",
+  "batch_id": "B-00001",
+  "checkpoint": [
+    24,
+    24,
+    "processing"
+  ],
+  "expected": 24,
+  "ledger_pairs": 48,
+  "notifications": 24,
+  "outbox_events": 24,
+  "passed": true,
+  "payments": 24
+}

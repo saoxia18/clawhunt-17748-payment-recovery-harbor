@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="10" time="7.096" timestamp="2026-12-30T22:11:55.012503+08:00" hostname="IRONMANMac-Studio.local"><testcase classname="tests.cases.test_answer_isolation" name="test_public_verifier_does_not_import_reference_solution" time="0.003" /><testcase classname="tests.cases.test_answer_isolation" name="test_reference_package_contains_only_source_and_no_runtime_artifacts" time="0.000" /><testcase classname="tests.cases.test_legacy_contract" name="test_legacy_payment_refund_and_fee_contract" time="0.517"><failure message="AssertionError: assert {'amount_cent...t_cents', ...} == {'amount_cent...t_cents', ...}&#10;  &#10;  Extra items in the left set:&#10;  'identifier'&#10;  Extra items in the right set:&#10;  'id'&#10;  Use -v to get more diff">service = &lt;conftest.Service object at 0x109308cd0&gt;
+
+    def test_legacy_payment_refund_and_fee_contract(service):
+        health = service.get("/health")
+        assert health.status_code == 200
+        assert health.json() == {"status": "ok", "seed_count": 24}
+    
+        quote = service.get("/api/fees/quote", params={"amount_cents": 1000})
+        assert quote.status_code == 200
+        assert quote.json() == {"amount_cents": 1000, "fee_cents": 59, "net_cents": 941}
+        assert service.get("/api/fees/quote", params={"amount_cents": 0}).json()["fee_cents"] == 30
+    
+        page = service.get("/api/payments", params={"batch_id": "B-00001", "offset": 0, "limit": 2})
+        assert page.status_code == 200
+        body = page.json()
+        assert body["total"] == 24 and body["offset"] == 0 and body["limit"] == 2
+        assert len(body["items"]) == 2
+        first = body["items"][0]
+&gt;       assert set(first) == {"id", "batch_id", "external_id", "sequence", "amount_cents", "fee_cents", "net_cents", "status", "refund_of_id"}
+E       AssertionError: assert {'amount_cent...t_cents', ...} == {'amount_cent...t_cents', ...}
+E         
+E         Extra items in the left set:
+E         'identifier'
+E         Extra items in the right set:
+E         'id'
+E         Use -v to get more diff
+
+tests/cases/test_legacy_contract.py:17: AssertionError</failure></testcase><testcase classname="tests.cases.test_legacy_contract" name="test_http_validation_and_unknown_resources" time="0.554" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[before_ledger_commit]" time="1.179" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_ledger_before_notification]" time="1.202" /><testcase classname="tests.cases.test_recovery" name="test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]" time="1.178" /><testcase classname="tests.cases.test_recovery" name="test_settled_batch_restart_completes_reconciliation" time="1.094" /><testcase classname="tests.cases.test_recovery" name="test_concurrent_process_and_recover_are_idempotent" time="0.676" /><testcase classname="tests.cases.test_seed_50000" name="test_default_seed_has_50000_deterministic_synthetic_rows" time="0.653" /></testsuite></testsuites>

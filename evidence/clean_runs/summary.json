@@ -1,0 +1,133 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "Python 3.11.15",
+  "runs": [
+    {
+      "apply_reference": {
+        "elapsed_seconds": 0.018,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run1/solve.log"
+      },
+      "create_venv": {
+        "elapsed_seconds": 1.647,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run1/create-venv.log"
+      },
+      "empty": {
+        "elapsed_seconds": 8.152,
+        "exit_code": 1,
+        "log": "evidence/clean_runs/run1/empty.log"
+      },
+      "finished_at": "2026-12-30T14:08:34.426738+00:00",
+      "install": {
+        "elapsed_seconds": 5.773,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run1/install.log"
+      },
+      "licenses": {
+        "elapsed_seconds": 0.157,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run1/licenses.log"
+      },
+      "matrix": {
+        "elapsed_seconds": 51.631,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run1/matrix.log"
+      },
+      "python": "Python 3.11.15",
+      "reference": {
+        "elapsed_seconds": 7.309,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run1/ref.log"
+      },
+      "run": 1,
+      "started_at": "2026-12-30T14:07:19.738606+00:00",
+      "status": "passed"
+    },
+    {
+      "apply_reference": {
+        "elapsed_seconds": 0.017,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run2/solve.log"
+      },
+      "create_venv": {
+        "elapsed_seconds": 1.686,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run2/create-venv.log"
+      },
+      "empty": {
+        "elapsed_seconds": 8.364,
+        "exit_code": 1,
+        "log": "evidence/clean_runs/run2/empty.log"
+      },
+      "finished_at": "2026-12-30T14:09:48.951453+00:00",
+      "install": {
+        "elapsed_seconds": 5.433,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run2/install.log"
+      },
+      "licenses": {
+        "elapsed_seconds": 0.116,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run2/licenses.log"
+      },
+      "matrix": {
+        "elapsed_seconds": 51.232,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run2/matrix.log"
+      },
+      "python": "Python 3.11.15",
+      "reference": {
+        "elapsed_seconds": 7.433,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run2/ref.log"
+      },
+      "run": 2,
+      "started_at": "2026-12-30T14:08:34.668720+00:00",
+      "status": "passed"
+    },
+    {
+      "apply_reference": {
+        "elapsed_seconds": 0.017,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run3/solve.log"
+      },
+      "create_venv": {
+        "elapsed_seconds": 1.671,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run3/create-venv.log"
+      },
+      "empty": {
+        "elapsed_seconds": 8.054,
+        "exit_code": 1,
+        "log": "evidence/clean_runs/run3/empty.log"
+      },
+      "finished_at": "2026-12-30T14:11:03.733740+00:00",
+      "install": {
+        "elapsed_seconds": 5.662,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run3/install.log"
+      },
+      "licenses": {
+        "elapsed_seconds": 0.117,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run3/licenses.log"
+      },
+      "matrix": {
+        "elapsed_seconds": 51.704,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run3/matrix.log"
+      },
+      "python": "Python 3.11.15",
+      "reference": {
+        "elapsed_seconds": 7.322,
+        "exit_code": 0,
+        "log": "evidence/clean_runs/run3/ref.log"
+      },
+      "run": 3,
+      "started_at": "2026-12-30T14:09:49.184531+00:00",
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

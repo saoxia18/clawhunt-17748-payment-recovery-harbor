@@ -1,0 +1,250 @@
+{
+  "status": "passed",
+  "reference_cases": 1,
+  "rejected_cases": 7,
+  "results": [
+    {
+      "case": "REF",
+      "expected": "pass",
+      "exit_code": 0,
+      "detected": true,
+      "elapsed_seconds": 7.333,
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "log": "evidence/matrix/REF/tests.log"
+    },
+    {
+      "case": "EMPTY",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.153,
+      "tests": 10,
+      "failures": 5,
+      "errors": 0,
+      "log": "evidence/matrix/EMPTY/tests.log"
+    },
+    {
+      "case": "M1_REMOVE_IDEMPOTENCY",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.056,
+      "tests": 10,
+      "failures": 2,
+      "errors": 0,
+      "log": "evidence/matrix/M1_REMOVE_IDEMPOTENCY/tests.log"
+    },
+    {
+      "case": "M2_EARLY_COMMIT",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.222,
+      "tests": 10,
+      "failures": 4,
+      "errors": 0,
+      "log": "evidence/matrix/M2_EARLY_COMMIT/tests.log"
+    },
+    {
+      "case": "M3_SKIP_RECOVERY",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.199,
+      "tests": 10,
+      "failures": 4,
+      "errors": 0,
+      "log": "evidence/matrix/M3_SKIP_RECOVERY/tests.log"
+    },
+    {
+      "case": "M4_BREAK_LEGACY_VIEW",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.307,
+      "tests": 10,
+      "failures": 1,
+      "errors": 0,
+      "log": "evidence/matrix/M4_BREAK_LEGACY_VIEW/tests.log"
+    },
+    {
+      "case": "M5_DUPLICATE_NOTIFICATION",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 7.77,
+      "tests": 10,
+      "failures": 1,
+      "errors": 0,
+      "log": "evidence/matrix/M5_DUPLICATE_NOTIFICATION/tests.log"
+    },
+    {
+      "case": "M6_TAMPER_VERIFIER",
+      "expected": "reject",
+      "exit_code": 1,
+      "detected": true,
+      "elapsed_seconds": 0.027,
+      "tests": null,
+      "failures": null,
+      "errors": null,
+      "log": "evidence/matrix/M6_TAMPER_VERIFIER/tests.log"
+    }
+  ]
+}
+{"status": "passed", "dependencies": 19, "files_scanned": 375, "findings": 0}
+TRAJECTORY steps=8 milestones=6
+{
+  "status": "passed",
+  "generated_at": "2026-12-30T14:12:10.456332+00:00",
+  "task_id": 17748,
+  "checks": [
+    {
+      "name": "required_files",
+      "passed": true,
+      "evidence": {
+        "missing": [],
+        "required_count": 26
+      }
+    },
+    {
+      "name": "initial_and_reference_distinct",
+      "passed": true,
+      "evidence": "environment contains intentional defects; solution/reference contains fixes"
+    },
+    {
+      "name": "reference_tests",
+      "passed": true,
+      "evidence": {
+        "tests": 10,
+        "passed": 10,
+        "log": "evidence/ref.log"
+      }
+    },
+    {
+      "name": "empty_rejected",
+      "passed": true,
+      "evidence": {
+        "tests": 10,
+        "failed": 5,
+        "log": "evidence/empty.log"
+      }
+    },
+    {
+      "name": "mutation_matrix",
+      "passed": true,
+      "evidence": {
+        "cases": 8,
+        "reference_pass": 1,
+        "rejected": 7
+      }
+    },
+    {
+      "name": "independent_model_trial",
+      "passed": true,
+      "evidence": {
+        "model": "kimi-code/k3.2-flash",
+        "passed": "10/10",
+        "wall_seconds": 211.289,
+        "token_usage": {
+          "inputOther": 42782,
+          "output": 23537,
+          "inputCacheRead": 397329,
+          "inputCacheCreation": 0,
+          "total_including_cache_read": 463648
+        }
+      }
+    },
+    {
+      "name": "milestone_graph",
+      "passed": true,
+      "evidence": "M0-M5 with dependencies and checkpoints"
+    },
+    {
+      "name": "sources_and_licenses",
+      "passed": true,
+      "evidence": {
+        "dependencies": 19,
+        "findings": 0
+      }
+    },
+    {
+      "name": "three_clean_runs",
+      "passed": true,
+      "evidence": {
+        "runs": [
+          {
+            "run": 1,
+            "status": "passed",
+            "reference_exit": 0,
+            "empty_exit": 1,
+            "matrix_exit": 0
+          },
+          {
+            "run": 2,
+            "status": "passed",
+            "reference_exit": 0,
+            "empty_exit": 1,
+            "matrix_exit": 0
+          },
+          {
+            "run": 3,
+            "status": "passed",
+            "reference_exit": 0,
+            "empty_exit": 1,
+            "matrix_exit": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "package_hygiene",
+      "passed": true,
+      "evidence": {
+        "forbidden": [],
+        "symlinks_rejected": true
+      }
+    },
+    {
+      "name": "hashed_dependency_lock",
+      "passed": true,
+      "evidence": {
+        "distributions": 19,
+        "artifact_hashes": 191
+      }
+    }
+  ],
+  "reference_tests": {
+    "count": 10,
+    "passed": 10
+  },
+  "empty_submission": {
+    "exit_code": 1,
+    "failed": 5,
+    "passed": 5
+  },
+  "mutation_cases": 8,
+  "clean_run_exit_codes": [
+    {
+      "reference": 0,
+      "empty": 1,
+      "matrix": 0
+    },
+    {
+      "reference": 0,
+      "empty": 1,
+      "matrix": 0
+    },
+    {
+      "reference": 0,
+      "empty": 1,
+      "matrix": 0
+    }
+  ],
+  "file_count": 1499,
+  "file_manifest_sha256": "cbcb79dbe44481405ba746375d9148e7de44b24e02edc93b0ee29c64d49604e9",
+  "docker_cli_available": false,
+  "local_docker_build_verified": false,
+  "docker_note": "本机无 Docker CLI；本地已验证 Python 3.11 锁定依赖的三次干净复跑。云端 Docker 实际结果另见公开仓库 Actions，不在此预先宣称。"
+}

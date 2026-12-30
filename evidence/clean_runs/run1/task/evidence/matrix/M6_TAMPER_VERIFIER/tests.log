@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "reason": "verifier_integrity",
+  "files": [
+    {
+      "path": "tests/cases/conftest.py",
+      "expected": "31eeb3f4ea2ab090f2dca17fe5bdb02b51f493a0929cb5a0babb47a0f0d11504",
+      "actual": "d4272ff1dbf116f9c0b93e290cbb62a069aca63a218561b49637a3362bd10f22"
+    }
+  ]
+}

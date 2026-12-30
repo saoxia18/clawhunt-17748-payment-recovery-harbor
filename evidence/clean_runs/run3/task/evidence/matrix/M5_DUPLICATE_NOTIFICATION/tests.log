@@ -1,0 +1,29 @@
+VERIFIER_INTEGRITY: PASS (7 files)
+......F...                                                               [100%]
+=================================== FAILURES ===================================
+_ test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint] _
+
+service = <conftest.Service object at 0x109b93610>
+point = 'after_notification_before_checkpoint'
+
+    @pytest.mark.parametrize("point", [
+        "before_ledger_commit",
+        "after_ledger_before_notification",
+        "after_notification_before_checkpoint",
+    ])
+    def test_process_crash_restart_recovers_exactly_once(service, point):
+        crashed = service.post("/api/batches/B-00001/process", json={"crash_point": point})
+        assert crashed.status_code == 500
+        assert crashed.json()["crash_point"] == point
+        service.restart()
+        recovered = service.post("/api/batches/B-00001/recover")
+>       assert recovered.status_code == 200, recovered.text
+E       AssertionError: Internal Server Error
+E       assert 500 == 200
+E        +  where 500 = <Response [500 Internal Server Error]>.status_code
+
+tests/cases/test_recovery.py:19: AssertionError
+- generated xml file: /Users/bruceliu/projects/clawhunt-agent/deliverables/17748/evidence/clean_runs/run3/task/evidence/matrix/M5_DUPLICATE_NOTIFICATION/task/evidence/junit.xml -
+=========================== short test summary info ============================
+FAILED tests/cases/test_recovery.py::test_process_crash_restart_recovers_exactly_once[after_notification_before_checkpoint]
+1 failed, 9 passed in 7.73s
